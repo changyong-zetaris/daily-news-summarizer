@@ -1,107 +1,35 @@
 {
   "_metadata": {
-    "fetched_at": "2026-12-22T01:03:05Z",
+    "fetched_at": "2026-12-22T23:36:31Z",
     "keyword_count": 10
   },
   "keywords": {
     "AI project failure data quality": [
       {
-        "title": "Local Data Could Help the Global South Capture AI’s Downstream Value - Tech Policy Press",
-        "text": "Local Data Could Help the Global South Capture AI’s Downstream Value&nbsp;&nbsp;Tech Policy Press",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmhDQ1pNSmFkdVB0QzBZSDBERzE1OWR4U3VUMGhNcTZuNm9vVnVCUTZDWVNTRlJ2dWxLcjZzUGJCd3dRQVJKYThMUVRpUndFU3Y4dk9uRG9vT0dxam9uNzRQN3BDU184d1VkdlVQVkVDOUxIR1l5MUhEN21lT21fUUs4UEdfRXRDUnh0THZfS3ByY0kyMHFTZ0tuN1F4cW9Ydml3ZmszMV8?oc=5",
-        "source": "Tech Policy Press",
-        "date": "Fri, 18 Dec 2026 10:02:50 GMT",
+        "title": "Digital transformation readiness for scalability - RSM US LLP",
+        "text": "Digital transformation readiness for scalability&nbsp;&nbsp;RSM US LLP",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkQwUHpQcWRtOEh0aGRKM1hiaFVVSTZHcXFJNEswMjNvazdqbTJMbTA0dnhWeTJMbUtvNkFZRjlwcWdidXg0N3hpbmYyT1VFUnNCMTBKMlhacHU4WHh2eHFrRFRqQ1lJT3huRXc4Q1ZkZG5HdjY0SmlYM1R1Q2tvREI2YjJ3dWZGd3FuRmVwRFRrcTY2MmRnVjZTZGhJQVZMNU9qOE1LeXJESGZQM3FyVw?oc=5",
+        "source": "RSM US LLP",
+        "date": "Tue, 22 Dec 2026 13:27:26 GMT",
+        "iso_date": "2026-12-22",
+        "channel": "News",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "Most AI projects in finance fail. Not because of the technology, but because of everything around it. As CFO (EMEA), AWS Amazon Web Services (AWS) I was interviewed on a Podcast by Tushar Kansal for an honest conversation about what it really takes to m - LinkedIn",
+        "text": "Most AI projects in finance fail. Not because of the technology, but because of everything around it. As CFO (EMEA), AWS Amazon Web Services (AWS) I was interviewed on a Podcast by Tushar Kansal for an honest conversation about what it really takes to m&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmduSUx3eXh1RlRBbktOMU81SnphNXhkOC1jdjhWY2c0dHV4ZTZIUlJrc000OXh1emxHMWdxcEVvZUk2V01raUtYYjFFSHVNcFVHYXItZEpESlI2MWxPa09HZ2Y2NWZIVjZCb0Z4STlyR1Q0LUhaV0tnVHZKZE9DZ3lpcVQwUzRaN1d2UnNrR3NmTks2YWo5bEJvcURVWnNtUUFWOVJNQTVaQjVseVJBR191VVlyLWJVbmhKOGdjMWlvZw?oc=5",
+        "source": "LinkedIn",
+        "date": "Fri, 18 Dec 2026 12:08:00 GMT",
         "iso_date": "2026-12-18",
-        "channel": "News",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "CRN Best Of The Channel Awards 2026: How AI Is Transforming The Way Solution Providers Do Business - www.crn.com",
-        "text": "CRN Best Of The Channel Awards 2026: How AI Is Transforming The Way Solution Providers Do Business&nbsp;&nbsp;www.crn.com",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWnllQmVUczIySk9ZUE4zQzA5bUF5RVZ0Tkl1dWEzSGg1U3l1MzR2NVJmUDJERzAyVVpBZ3kxRXV4UHNQVWFvN0FGdjJkR190VGJMUm1LMlAyOFcyRTRkQTRVclBHVmJWOE0xVENnQ2xNWXZDdWU3XzFJblBWVHJUd0p0OU14Ym5aaHBORmtHNWlnSXJ5eFZtaWRERkhKWmdpSnlvVGQwX0JDT0ZYd2dKMUVpcFVmdi1BSjJsODhiNDktbEdQY1RGNEIxckRzYldVRkU0aA?oc=5",
-        "source": "www.crn.com",
-        "date": "Fri, 18 Dec 2026 05:45:26 GMT",
-        "iso_date": "2026-12-18",
-        "channel": "News",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines - Snowflake",
-        "text": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines&nbsp;&nbsp;Snowflake",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5",
-        "source": "Snowflake",
-        "date": "Sun, 20 Dec 2026 02:10:23 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "News",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Databricks Lakeflow: The Future of Modern Data Engineering - LinkedIn",
-        "text": "Databricks Lakeflow: The Future of Modern Data Engineering&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzNtVERJTzlGdlU5aUNacFRkaGM1cEYyd3RjeTJ1emNXdld4bTVIaFFvSE5hTUNxT0d2OVg5TWtGRTZmVllpTV85VnNtOE1VWjZOOVhXLTNPajdHSFFQVnhlZmFQMW5QdFpycDJxRmVVc0YtamNhTnB4MmhjM25Ic1VRU2JtcGFyMVRyYVlNSml1eVUxcEhLSjVTcmJQODJkeXhVbkJGeVlSSWNsLTZTRHpqR0VKV3Bi?oc=5",
-        "source": "LinkedIn",
-        "date": "Thu, 17 Dec 2026 23:18:28 GMT",
-        "iso_date": "2026-12-17",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "2026 Data and AI Trends - LinkedIn",
-        "text": "2026 Data and AI Trends&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFNhc0c2bDF3NUVZQTZSRng2RmVLN3YxaTlJWHRnQWNIUWZoZjlQeHd0Q1R2dFhCQjRnRy05ZXFYclNGd1pmYkNBMVctMVlfdGRURTlVTDcyLXBPUmx5OEo0VmJHUkdHQzRMQTE0NGJwcG01bkRiYVcxT3FMMzduazhBMVdmSTdfUS05QTBTaWkxYlFEV0xSRHhJYklsOVd2UTB3YjZ3?oc=5",
-        "source": "LinkedIn",
-        "date": "Sun, 20 Dec 2026 16:00:30 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "AI is becoming the data engineer’s second keyboard. It can write SQL, debug pipelines, generate tests, explain Spark jobs, trace failures, and automate repetitive workflows. But using one chatbot for everything barely scratches the surface. The real advantage - LinkedIn",
-        "text": "AI is becoming the data engineer’s second keyboard. It can write SQL, debug pipelines, generate tests, explain Spark jobs, trace failures, and automate repetitive workflows. But using one chatbot for everything barely scratches the surface. The real advantage&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTBTcXBmaHpUN2FZMnBHSlFxTlRRcV9PU19CQVpPWlpFbGxPYWpRRDRyU2FubkJqSVZfaTFIblFuRU8tVTNkaGVWNDA1YnhfajVFVmFBclJZR0pPQ3hNU1dQN1ZWX1dzS0FTby1UdFJjMU80OFlxTjJ5d2hydHFndDI5MkdnQlpGZmRjMTJHT1piem8wVHM4TUhsMEk5aG9Sc1dfbnY0YWhBRUZfM1l6U2N5enBlM0FmZ1JLWC1hWmVveHZSR1E?oc=5",
-        "source": "LinkedIn",
-        "date": "Mon, 21 Dec 2026 06:36:51 GMT",
-        "iso_date": "2026-12-21",
         "channel": "LinkedIn",
         "analysis": {
           "summary": [
@@ -150,30 +78,12 @@
         }
       },
       {
-        "title": "AI Can Fake a CV. Here’s How I Interview Engineers and Product Managers in 65 Minutes - Medium",
-        "text": "AI Can Fake a CV. Here’s How I Interview Engineers and Product Managers in 65 Minutes&nbsp;&nbsp;Medium",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeElzSDJaWU1wWlZ2SFN3S1lVU0dBNmlnT0FPbkt2R0Z4TmlqNktuYy1BY2VxaUtfRVJ0TUtyMUU1YlJIY2Jkb3pDUGhCaXJRcDQ1Ymp6S0ZadV9EYkhSTFRGUkctWmRCWGhVbXdkT1RsVFpWR2VSYl93QmJwZ0l6WTd3WjI4NGF0Z3FsYklnYVA3NXhyQ1hFZEFCamViTEsxcDF6MWZrV2hmUi0xcC1IREtVNUxZdXVReC01aWJtSmhjLVdyVTY0?oc=5",
+        "title": "Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest | by Pinterest Engineering | Dec, 2026 - Medium",
+        "text": "Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest | by Pinterest Engineering | Dec, 2026&nbsp;&nbsp;Medium",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmRpLUFCRWVwckJfaUNKMmFKVWdCTWJvb3prU3BhNG1VODh0NmtfVDFEMURLelRwLUhNbkV4R2FxRU9GR1VPR1R0WUtNdzBmNS1tbHlwRU9qRVMxUGJzbGNtOG9PU0Z2dDI1RVlXN0dhLVJoZzh6ZWd2VDNoNGRCOXQxYXpFTUpvVjZ4Y3ZvNHBZbXdILVYwXzhZTzFtb3lKNHVhd1hDTjZUVHBZN0ZFeUZDSWNKN0hxd1lwTENB?oc=5",
         "source": "Medium",
-        "date": "Sun, 20 Dec 2026 11:22:27 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "Medium",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "How to get an AI security job in cybersecurity | Complete Roadmap - Medium",
-        "text": "How to get an AI security job in cybersecurity | Complete Roadmap&nbsp;&nbsp;Medium",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPend5ekNadDVCeElIUWgwSFU2X3J6ajBCaTFiZWdXSmhrTHlId1NTTkh5YkJKVzRETzhRdGlLRnI5TkcxcDBQSUJmcmRQeGpoRFA4cDNwR0RUN09fbVFlSmljdGVRZUNseWQ4LVFDUU1Jb3RNQjE3dVN0WXB6YUh5UDhyZGJ4MlRFa0s4al9oNnNINDIxY2pVR3FWWEFHQnRWMjRDbkZ4bnQwV2c?oc=5",
-        "source": "Medium",
-        "date": "Sun, 20 Dec 2026 08:23:30 GMT",
-        "iso_date": "2026-12-20",
+        "date": "Thu, 17 Dec 2026 18:01:02 GMT",
+        "iso_date": "2026-12-17",
         "channel": "Medium",
         "analysis": {
           "summary": [
@@ -204,12 +114,12 @@
         }
       },
       {
-        "title": "Grok Build 201 - YouTube",
-        "text": "Grok Build 201&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9naTJPZkNoRzRnajFaM2pqSzY2dU01TGNTZFRmUS15X3l5a1ppcEU2cTBkZGltWWRmWTA0UzlGUXZURWtYb0gwVDJMajhMMm4xN1RjMDdn?oc=5",
+        "title": "Vance vows Republicans will “take this country BACK” after midterm loss - YouTube",
+        "text": "Vance vows Republicans will “take this country BACK” after midterm loss&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93SlNoV0pvZVpheXRuUnA1bjk2Rk5YQmVxLTVxVF83NmdYQl9kU0xpaHdEaUUybjJwWnBEdVlrdV81bmNDajktV19PaFdaTHRfdTgyaw?oc=5",
         "source": "YouTube",
-        "date": "Fri, 18 Dec 2026 14:49:40 GMT",
-        "iso_date": "2026-12-18",
+        "date": "Sun, 20 Dec 2026 00:03:44 GMT",
+        "iso_date": "2026-12-20",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -240,12 +150,12 @@
         }
       },
       {
-        "title": "Funeral for Brooklyn Chef Jacky Liang after deadly subway beating - YouTube",
-        "text": "Funeral for Brooklyn Chef Jacky Liang after deadly subway beating&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tblRjdG8tMUVFdkZMaWVvN0FoT1NuNnppQUtIQkw1RWpxaHRFSjJkRkYtSjdIai1ScmVZOUU4YXZOeXptcUdwdkNXR0lNNnZkSG1CMF9B?oc=5",
+        "title": "YOLO on Raspberry Pi LESSON 5: Draw Custom Bounding Boxes in OpenCV - YouTube",
+        "text": "YOLO on Raspberry Pi LESSON 5: Draw Custom Bounding Boxes in OpenCV&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCQU9RRGo1NnZZV0VheTJPQnZ1ZjRUU25Rak01RmtTN2VuWmVmOWZkVXZEbzJZUTd2LXpIYm9XeXdiTWZaSkp5OTVqY1c1WjAtYnZ2emV3?oc=5",
         "source": "YouTube",
-        "date": "Fri, 18 Dec 2026 17:20:29 GMT",
-        "iso_date": "2026-12-18",
+        "date": "Sat, 19 Dec 2026 16:00:11 GMT",
+        "iso_date": "2026-12-19",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -296,12 +206,12 @@
         }
       },
       {
-        "title": "2027 will put security data infrastructure to the test - LinkedIn",
-        "text": "2027 will put security data infrastructure to the test&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcU9mZ3hidEVsdUNxTGdHSjljWk93ZWU4Tkhla0JuNlFNNzJkMmM4VnEyeFNSY3NTSU9HaGNtQTFJR1E3MVBsbG42alpycC1pRUJDUkhnc3d4WTVSUDdiaVNxWDhMdkVnZlhIZmstS3MwanV6Qko2RW53bFJycHRUMWpzeVc0dDExMmNETEFuUHlfUEc0QUo2RFlPdkV3VGRrQXI0cEQyRlotbUduTENSSHJrWEs?oc=5",
+        "title": "Playing it safe with AI could be the riskiest move of all. 💡 As autonomous AI reshapes how businesses operate, CIOs have an opportunity to rethink the relationship between innovation and control. Guy Kawasaki shares why bold thinking, open ecosystems, an - LinkedIn",
+        "text": "Playing it safe with AI could be the riskiest move of all. 💡 As autonomous AI reshapes how businesses operate, CIOs have an opportunity to rethink the relationship between innovation and control. Guy Kawasaki shares why bold thinking, open ecosystems, an&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0hSNngxMmdjS21SY1lYenpfREl2bVFhQ2FhOWI5d25NMzMzM1pXdXB1SUJJemQ2SE03VTh5TzN2OE1xZF9va2dRVXVWcm5MdDJ3cVY4MU5TUTFIVUJCMVFRaVhOQU1wazV1SEpoMGY2TVByX0FVSmJERlFrT21CUGMzOVJWY1FmRnM3X3BkOVVsRzNqRE4wRGtzcUttLXVqRHhxdmFWeFI2alM2M0E5ZkRKUlpEaWpQNUE?oc=5",
         "source": "LinkedIn",
-        "date": "Fri, 18 Dec 2026 13:17:53 GMT",
-        "iso_date": "2026-12-18",
+        "date": "Wed, 16 Dec 2026 14:00:33 GMT",
+        "iso_date": "2026-12-16",
         "channel": "LinkedIn",
         "analysis": {
           "summary": [
@@ -314,13 +224,13 @@
         }
       },
       {
-        "title": "Systems Thinking in Enterprise Compute - LinkedIn",
-        "text": "Systems Thinking in Enterprise Compute&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeU9yLUZXVHRBcVl0UDZSX3NPRVM4ZkpMQzROUjFOMHdHeUU4Ym1jUWVkMnVMMnBBWmJFWDlQcXQ5enU4WFplQU4zODdmNnBBTFlaRjgtZnMzUk5tc2tCMUh0emN5VEJIVWFLNkNtVi1Help0TXlGaUxnNGw1cGhzRjFmM1dlQm8xX3ZzQ3AxT1NoSkpRdnlMUVpBckdRRFgtd25SdlFPckMyRmxuenAyeElkZ183a0dPSm9uNWF4alNvbnFqc2p1UkowZw?oc=5",
-        "source": "LinkedIn",
-        "date": "Sat, 19 Dec 2026 22:32:25 GMT",
-        "iso_date": "2026-12-19",
-        "channel": "LinkedIn",
+        "title": "“You cannot have a credible AI strategy without a well-managed data foundation,” says Vince Goveas, director of product management at Capital One Software, on what it takes to prepare enterprise data for the AI era. \n\nListen to the latest episode of the Business Lab podcast to learn more: https://ter.li/mittr_capitalone_pod_social\n\nIn partnership with 𝗖𝗮𝗽𝗶𝘁𝗮𝗹 𝗢𝗻𝗲 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 - Facebook",
+        "text": "“You cannot have a credible AI strategy without a well-managed data foundation,” says Vince Goveas, director of product management at Capital One Software, on what it takes to prepare enterprise data for the AI era. \n\nListen to the latest episode of the Business Lab podcast to learn more: https://ter.li/mittr_capitalone_pod_social\n\nIn partnership with 𝗖𝗮𝗽𝗶𝘁𝗮𝗹 𝗢𝗻𝗲 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUVIzVkZiZkowcm5wNmlhdGRaZlQwdEVjOGFXYVJDb0JGbllzcXBGWUhGLXRYcUVjdGw2U2NLQXR2Mm92TXNyQmhvbHMzVnpFM2UtbE13WnhncXJ1R2Vyd1lzcTEzT3ZsdnpyZnRVYllaZ3kyc0E1U0w2c0V1VnZzVGZSb2FGLU1XNGRaUktmLUtucEExbS00N1pjTjFma2xkU0VYZG03NWN5aTlwNTdoQ0NLTEhUQ0lIVGNFRTIzR0FzbTBpMnlVTlAydmxULWxldFFYOXNDbUw3TGdSWXhj?oc=5",
+        "source": "Facebook",
+        "date": "Thu, 17 Dec 2026 19:27:24 GMT",
+        "iso_date": "2026-12-17",
+        "channel": "Facebook",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -332,30 +242,12 @@
         }
       },
       {
-        "title": "Enterprise Planning Automation Trends - LinkedIn",
-        "text": "Enterprise Planning Automation Trends&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNm1peUhrVHRvbFFIc2pYQldkMkhIcWFyZzQ1YlplamRKQUUyQ3FiMUwyR3Q0cHZIUHhaalJDc0tkdVRTcWlPZVVULXhUWk1yemJKTmVPZHFXaTdoSEdJdklMSUNXSVRkcUNIWVdHeldpcVF3X3ZaaUZYdlRxa1pZc1c0SXJQUTZldWc0enBrcjA3Uk9vLXFDQ1RUU3lLRDUtZEpQVG1jY25lZXJxc3h3Rmx6bmM?oc=5",
-        "source": "LinkedIn",
-        "date": "Mon, 21 Dec 2026 12:54:20 GMT",
+        "title": "Enterprise AI needs a stronger data foundation. \n\nWhen sensitive data is scattered across cloud apps, file shares, SaaS platforms, and data lakes, AI security becomes much harder to control.\n\nOur new Emerj report brings together perspectives from Citi, Google Cloud, and Veeam on the four requirements for safer AI at scale. If your team is evaluating AI governance, model access, data classification, or exposure risk, this is worth a read.\n\nGet a copy now. https://bit.ly/4knhCFj - Facebook",
+        "text": "Enterprise AI needs a stronger data foundation. \n\nWhen sensitive data is scattered across cloud apps, file shares, SaaS platforms, and data lakes, AI security becomes much harder to control.\n\nOur new Emerj report brings together perspectives from Citi, Google Cloud, and Veeam on the four requirements for safer AI at scale. If your team is evaluating AI governance, model access, data classification, or exposure risk, this is worth a read.\n\nGet a copy now. https://bit.ly/4knhCFj&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWw3X2p1UG8wc1BsQ05HZ2lmTnM2VzlyVUpNNHk1QXBIN0w0VXVuMjBORUZhZmh0bzlIX0JoYWJJSjVqQ05QOUx6U19oUW83N0E5aXF0NXpWeVJUbG1mVVBCRXk2RGZLMmtxb3pmbzNzOHA2bk13cXFaeHZVLU9DemJhWklQY2tXRTZLaEtKaE5CZERnb0ZFZzBsOXNQRUlyLUJJMGVCR1VaUmpKTnpzOXVKeVBsRTNVNzNoMnZXQTBhUTdqaHp6eXhyLUdIZWpvX1RJaFdSLUY4Zw?oc=5",
+        "source": "Facebook",
+        "date": "Mon, 21 Dec 2026 08:53:01 GMT",
         "iso_date": "2026-12-21",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Is fragmented data slowing down your AI initiatives? You’re not alone. \n\nWe’re proud to expand our strategic partnership with 🤝 Hammerspace to help enterprises tackle this challenge. \n\nBy combining Hammerspace’s advanced data orchestration with our enterprise-class data infrastructure, businesses can easily connect AI to distributed data, while lowering complexity, cost and risk.\n\nRead the news: https://www.hitachivantara.com/en-us/news/gl261215 - Facebook",
-        "text": "Is fragmented data slowing down your AI initiatives? You’re not alone. \n\nWe’re proud to expand our strategic partnership with 🤝 Hammerspace to help enterprises tackle this challenge. \n\nBy combining Hammerspace’s advanced data orchestration with our enterprise-class data infrastructure, businesses can easily connect AI to distributed data, while lowering complexity, cost and risk.\n\nRead the news: https://www.hitachivantara.com/en-us/news/gl261215&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnp0OXFHMjZBU2xVWEFXTkJweWJVc182Tm1WOHFyS1NGbWF0XzlVVnV1WWpzeHd0T1dtWVV0c2tlczFjMTc0N0F4a2VkQU5xenQ2V1lvLUN4d1FkXy1zLXdHMWFnYU44eExJakxWai1QdThpazZZVnFwbmU3aWVpWlJ4WXVBYUNMRDhZa3BGZk91OVExQndmTG5JWUdrYzFwTUlBa1JFaGVic18xeEdhaFRsd1A2bTQ2YlVfcUJXbm9yTmE2QnJfQ21ud3ozLXVhdHVqYTlNcU5DaGpt?oc=5",
-        "source": "Facebook",
-        "date": "Tue, 15 Dec 2026 14:24:01 GMT",
-        "iso_date": "2026-12-15",
         "channel": "Facebook",
         "analysis": {
           "summary": [
@@ -368,67 +260,13 @@
         }
       },
       {
-        "title": "For businesses looking to adopt AI without risking confidential data or signing up for endless SaaS bills, MSI’s local AI computing solutions—including the Prestige N16 Flip AI+, EdgeMesa N AI+, EdgeXpert AI DGX Spark GB10, and XpertStation WS300—offer a smarter, more secure way to boost enterprise productivity.\n\nBy bringing AI processing directly onto on-premises hardware rather than relying solely on third-party cloud servers, organisations gain tighter control over both budgets and daily operations:\n\n- Lower Long-Term Costs vs. Cloud Subscriptions: A one-time investment in an on-premises AI setup can significantly reduce long-term costs compared to recurring cloud subscription fees. Based on MSI's case study, local AI generation replaced up to RM5,270 per month in combined cloud AI subscriptions. Over a 3-year period, this could translate into substantial cost savings, highlighting the stronger long-term ROI of a local setup compared to cloud-based subscriptions.\n\n- Stronger Data Se - Facebook",
-        "text": "For businesses looking to adopt AI without risking confidential data or signing up for endless SaaS bills, MSI’s local AI computing solutions—including the Prestige N16 Flip AI+, EdgeMesa N AI+, EdgeXpert AI DGX Spark GB10, and XpertStation WS300—offer a smarter, more secure way to boost enterprise productivity.\n\nBy bringing AI processing directly onto on-premises hardware rather than relying solely on third-party cloud servers, organisations gain tighter control over both budgets and daily operations:\n\n- Lower Long-Term Costs vs. Cloud Subscriptions: A one-time investment in an on-premises AI setup can significantly reduce long-term costs compared to recurring cloud subscription fees. Based on MSI's case study, local AI generation replaced up to RM5,270 per month in combined cloud AI subscriptions. Over a 3-year period, this could translate into substantial cost savings, highlighting the stronger long-term ROI of a local setup compared to cloud-based subscriptions.\n\n- Stronger Data Se&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS1dPeHdsTjdibkhpSDJ4OTduMGxvdDRNUTFScEFyYUwwVU9mbmNub19aM2MwOXdNMDBfeWdiaG51TDdqNHhZdDN2RlgzSHA5LXVyN2VtZUZfSWZwYTNaTkhheWM2X0Mxb2dPaHJxeGVKSkpXcm9WMk5SZURvMmZJYTdFMFJ2UURKTHNHQVF5WWhMeXJPN21NQTBRNXpndFB3b0d1OF8tYjlnR3N1N19XNFJJZmo1MHdGR3BWeU1sdUVvYlZUZDdNUkFncDNoTTZ0VW5z?oc=5",
+        "title": "Building the data foundation for an AI-driven enterprise.\nExcited to share that Feuji has joined the Snowflake Partner Network!\n\nHealthcare and financial services companies are putting AI to work, and it starts with trusted, well-governed data. By combining Feuji's expertise in data engineering, modernization, and Applied AI with the #Snowflake AI Data Cloud, we help enterprises modernize their data, govern it securely, and turn it into measurable business value.\n\nFrom migration and integration to testing and managed services, #Feuji delivers end-to-end. \n\nLearn more: https://hi.switchy.io/149BS\n\n#SnowflakePartner #AIDataCloud #DataModernization #EnterpriseAI - Facebook",
+        "text": "Building the data foundation for an AI-driven enterprise.\nExcited to share that Feuji has joined the Snowflake Partner Network!\n\nHealthcare and financial services companies are putting AI to work, and it starts with trusted, well-governed data. By combining Feuji's expertise in data engineering, modernization, and Applied AI with the #Snowflake AI Data Cloud, we help enterprises modernize their data, govern it securely, and turn it into measurable business value.\n\nFrom migration and integration to testing and managed services, #Feuji delivers end-to-end. \n\nLearn more: https://hi.switchy.io/149BS\n\n#SnowflakePartner #AIDataCloud #DataModernization #EnterpriseAI&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQnM1UEJsMkFWSThlYXlDRHltQnBHdjBpX0RxMGg5cG1JclNHOWR0bVRYaW1YUkhycEhQSk5mMm9PQTloamJFb0ZERFJQRVVSV0JtNzV2SE16bGVWUWIwUUc1MUhkY1dyTjZJTlFWa0pNbTRMdDZtTVdwMWlua1RqVDBNOHBoRnlTbklPNU1sWWVyZkozUDVSSlRiYXNBYXI4UXUzdzhnNVR0WWdwS1NTWUhKYWRzblh1YWJSRVBkQ0F6LVcyTUZDUUhFU0RsNWtDMENlWg?oc=5",
         "source": "Facebook",
-        "date": "Tue, 15 Dec 2026 08:41:54 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Mon, 21 Dec 2026 14:00:05 GMT",
+        "iso_date": "2026-12-21",
         "channel": "Facebook",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "CYBERSECURITY MAHAKUMBH | Breach Costs Near $5 Mn; Give AI Agents ‘Least Agency’\n\nAt ET NOW’s Cybersecurity Mahakumbh, Arun Kumar Ramchandran, CEO, QBurst, warns enterprise breach costs have climbed from $1 Mn to nearly $5 Mn as interconnected, agentic workflows accelerate attacks. Rather than tacking security onto the end, he urges baking it into development and giving AI agents the least agency needed.\n\n#CybersecurityMahakumbh #EnterpriseSecurity #AgenticAI #CyberSecurity - Facebook",
-        "text": "CYBERSECURITY MAHAKUMBH | Breach Costs Near $5 Mn; Give AI Agents ‘Least Agency’\n\nAt ET NOW’s Cybersecurity Mahakumbh, Arun Kumar Ramchandran, CEO, QBurst, warns enterprise breach costs have climbed from $1 Mn to nearly $5 Mn as interconnected, agentic workflows accelerate attacks. Rather than tacking security onto the end, he urges baking it into development and giving AI agents the least agency needed.\n\n#CybersecurityMahakumbh #EnterpriseSecurity #AgenticAI #CyberSecurity&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSGZFY3V4SmsyaFRqQUg0OUs0VnBTSGJjUWM5MEJYVkhhNGVWQ0dWRUJxX3J1dHJTaWdUYUlXenFhUTVLZFUtZTRWU0ppZWI4SnBDalRQN1QwenhXb2JyTXdrVWNZdE1TcWpMNXJNQzhFa1pRQWNocEhsYk1sdGpPanRLV2FGZGgyUG5mczNDZVNwTVJJTzVUNnJQcFJFSUcwbHh2cFotNkY5bTNXMTBVNkpmd09lNVJtSG9FcWtiOFZpYkw5eEJ6MDFIek9FNWZU?oc=5",
-        "source": "Facebook",
-        "date": "Fri, 18 Dec 2026 14:46:44 GMT",
-        "iso_date": "2026-12-18",
-        "channel": "Facebook",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "What a year - Reddit",
-        "text": "What a year&nbsp;&nbsp;Reddit",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9obXhDSUh3UmNWR1hQengxdTlQNVRFQUJHNndUcmZNNXNZdFdRWnhnTHZVUGdNeW1BeUNuR19nYUhxSmZkdFpPMHZqNnFLRDZvenRld01peVBra2dkNEx1MkNjXzhQNFVoRXNZaGNTVQ?oc=5",
-        "source": "Reddit",
-        "date": "Sun, 20 Dec 2026 08:35:17 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "Reddit",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Is there a future for DevOps? - Reddit",
-        "text": "Is there a future for DevOps?&nbsp;&nbsp;Reddit",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzl1NDdhR242enhXcW9mMzR2UDl3czlzX0pVM2tiRkVtaFQzNGJrTUtsbXpoaGh0YTFzS3BRbkhKMXZaUEVLbzRXeWF4NG5Pa0p2bGpTRF9hSHI3UGlPQWVZclhwYlNYelRVSy1lODhYZ1JiQ3l3RzlaRkgxS0M2YVpZRVY?oc=5",
-        "source": "Reddit",
-        "date": "Tue, 15 Dec 2026 16:46:02 GMT",
-        "iso_date": "2026-12-15",
-        "channel": "Reddit",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -458,12 +296,30 @@
         }
       },
       {
-        "title": "going to zero... - YouTube",
-        "text": "going to zero...&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRRm9VZVZrMVlMbmdLMWJveW1xU21ZMlcyVzdDdDkwM2tINFdLal94aWxtVldhTlkzZ3J6cWQwbEN4Q0V3eFFEdDFpQnU3U0V6MkY2cmpR?oc=5",
+        "title": "UX vs. CX: Understanding the Difference and Why Organizations Need Both - Medium",
+        "text": "UX vs. CX: Understanding the Difference and Why Organizations Need Both&nbsp;&nbsp;Medium",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdnl2QlhfeXUzbEF6RF81NWhFZFdqRkM2MHBBMHdvdGdyd096ZUM4c3ZFUEpmZXh1Y3NDVzRGcC1qQkIyQk9wb1h2Q21fVzJEajdmYkhNOGlCcHNvMjJLRDJ0S2s0LUJFd04wcXNyak9VODBvaURtUU91Mk85a18wWXBPYURBVVlxd3ZfN3V4aS1ielpTM1c2X3ZjbWRRVEtQWW5KalpGS1BfYUZyYjAtMFdrX2lUSzNK?oc=5",
+        "source": "Medium",
+        "date": "Fri, 18 Dec 2026 18:07:11 GMT",
+        "iso_date": "2026-12-18",
+        "channel": "Medium",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "AI-Ready File Data Without Copying It Into a Data Lake | Nick Burling, Nasuni - YouTube",
+        "text": "AI-Ready File Data Without Copying It Into a Data Lake | Nick Burling, Nasuni&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qNzBlMUFFam9JS1g1WS1vRzJETXlsQnRJZ0F2VWpDaTZueFhBcFlrdEJyZmZwR0RHVFlwWTJIRS1NR0VBYmp4ekc2Q1dDemxUNU9LZ1lR?oc=5",
         "source": "YouTube",
-        "date": "Tue, 15 Dec 2026 19:11:26 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Mon, 21 Dec 2026 14:31:32 GMT",
+        "iso_date": "2026-12-21",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -476,12 +332,12 @@
         }
       },
       {
-        "title": "What Is SAP Business Data Cloud Masterclass? | ZaranTech - YouTube",
-        "text": "What Is SAP Business Data Cloud Masterclass? | ZaranTech&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJNE9yNlltazhiZXFpWTUyb1JWbVNNRExJaGVYRzBiU1h3NkF6UEFoODhXcmN5elZtQmVRQzNEZGY4YVB5clJmbnRLcGJXNzhmakhEbGdR?oc=5",
+        "title": "Explorer Lab - Graph Visualization atop GCP’s Spanner Graph - YouTube",
+        "text": "Explorer Lab - Graph Visualization atop GCP’s Spanner Graph&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mZERta01CNUpPS3pGRGltZUJjSWJCb3hmNGVDU3RGUHJ6VENwWEFpdm9KRV9HX0lqU0xfTXduSm1NV2hIaTQ2SmlWb3BYQTQ1QjM2dENB?oc=5",
         "source": "YouTube",
-        "date": "Tue, 15 Dec 2026 10:25:48 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Thu, 17 Dec 2026 14:30:28 GMT",
+        "iso_date": "2026-12-17",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -514,12 +370,12 @@
     ],
     "data integration challenges": [
       {
-        "title": "Data Connectivity: Connecting Enterprise Data Wherever It Lives - Snowflake",
-        "text": "Data Connectivity: Connecting Enterprise Data Wherever It Lives&nbsp;&nbsp;Snowflake",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uYVFsNTg1Tkh5R2JwX09iTzNSRUZSS0JLSzJXTUhfaGdDekxZVG1mQ2FDTnExUElQLXZWUmc4azNKTGFQWHU5WGhVNXJ3WnV4TWVHM0NFT0xobThoQmNqSE5nbGgyYkZJSmRrZHowdlVkQQ?oc=5",
-        "source": "Snowflake",
-        "date": "Fri, 18 Dec 2026 21:52:28 GMT",
-        "iso_date": "2026-12-18",
+        "title": "Space Force mulls data integration effort worth billions - DefenseScoop",
+        "text": "Space Force mulls data integration effort worth billions&nbsp;&nbsp;DefenseScoop",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzd5S2JUYkFqSW1NYmlPTGtZZFd6UnF5R1JDM1ZBbHlPV3pUQXNSaUFCUGN3dlI5N1F3UlpZanZELTFxSWE4MWh4aGpxZlNSajdYTmJ3d2wyUkZDWmpXajd4eWRzU1NRdmlPTFFBRExuUjRFMFFNTU9yUk84ejNacVNKMHdSa3VkUGV5dmFWYWhGNVd6a2FQZA?oc=5",
+        "source": "DefenseScoop",
+        "date": "Tue, 22 Dec 2026 18:14:17 GMT",
+        "iso_date": "2026-12-22",
         "channel": "News",
         "analysis": {
           "summary": [
@@ -532,31 +388,13 @@
         }
       },
       {
-        "title": "Stop thinking of GoldenGate as a project. Start thinking of it as infrastructure. Throughout my years working with Oracle GoldenGate, I have seen many organizations adopt the technology to address a specific requirement, database migration, high availability, - LinkedIn",
-        "text": "Stop thinking of GoldenGate as a project. Start thinking of it as infrastructure. Throughout my years working with Oracle GoldenGate, I have seen many organizations adopt the technology to address a specific requirement, database migration, high availability,&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakRMN0dVWFJkb1RLeFctdFpibDN3NjFFeVJXN2tiWVNQakdENEliZTl3QVRlSE9uemNkRDJRNTJZSUdJdlRCSGlxaTZWYUM2UGg3RFBvOERtcTNrZ19BUTBsalNRdUtwTDVkZUNvSlR3LVhrU1lab1BNb21UUm1RSmtOX2VhNkxFTzBza1NXYU96ekVlTWtTMmxSNWdlYmhRd2tXS1Z2azNvNGM?oc=5",
-        "source": "LinkedIn",
-        "date": "Sun, 20 Dec 2026 00:01:58 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Associate Data Engineer – Data Integration – 2027 - LinkedIn",
-        "text": "Associate Data Engineer – Data Integration – 2027&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0pCdGZEQm8tV01EbVEtM25oX3k5dENOVGljX2xzdGEzR25kSUZOM2JmLXdNc2FyUVpnVmRXN0E2bGRhY1VZTUNZVUZKZnJ5alZ4Vll3aDluVV9WcGRDaWxnNE90d3Y1MUpaYUhsc2NqcXN0Y2UzU3VxbjNkbHR3NU5mUzJzclpkSzdnMGdKSVpkclgxUzlBUEY0RXBrUldzeGhTdmJlOE5kOG5kaFlCOE9yT3RKYXpl?oc=5",
-        "source": "LinkedIn",
-        "date": "Sun, 20 Dec 2026 06:17:45 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "LinkedIn",
+        "title": "Data Connectivity: Connecting Enterprise Data Wherever It Lives - Snowflake",
+        "text": "Data Connectivity: Connecting Enterprise Data Wherever It Lives&nbsp;&nbsp;Snowflake",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uYVFsNTg1Tkh5R2JwX09iTzNSRUZSS0JLSzJXTUhfaGdDekxZVG1mQ2FDTnExUElQLXZWUmc4azNKTGFQWHU5WGhVNXJ3WnV4TWVHM0NFT0xobThoQmNqSE5nbGgyYkZJSmRrZHowdlVkQQ?oc=5",
+        "source": "Snowflake",
+        "date": "Fri, 18 Dec 2026 21:52:28 GMT",
+        "iso_date": "2026-12-18",
+        "channel": "News",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -586,48 +424,48 @@
         }
       },
       {
-        "title": "How to Solve Enterprise AI Data Integration Challenges - Facebook",
-        "text": "How to Solve Enterprise AI Data Integration Challenges&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRHZyOWIzMUxieWxHdGhVaEdOS0pielAzeGZ1dHVtZWNsdndWQy1fWUdLOGRuVTBuNU5fVWJNMDlDWjZwQVVsWncwalUydkNnWWFwMWlaMWhmdUxNQUxOa1N4VG96UzBaaUJEUHZubFl2TGtiREcxZUpEMllkRnhJeUFnYndUVHdzTmV6eFZjQWMtLU40alE?oc=5",
-        "source": "Facebook",
-        "date": "Tue, 15 Dec 2026 05:25:12 GMT",
-        "iso_date": "2026-12-15",
-        "channel": "Facebook",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Energy Storage & Remaining Urban Integration Challenges\nWhile energy storage systems help buffer short-term solar and wind fluctuations, scaling renewable integration in urban data centers still faces three major hurdles:\n\n    Uncertainties vs. Deterministic Controls: Weather variables (solar irradiance, wind speed, ambient temperature) and IT workloads (varying by time of day and holidays) carry significant uncertainty. Most existing controllers use deterministic frameworks that assume perfect forecasts, which can lead to suboptimal or infeasible operation in practice—underscoring the need for robust optimization.\n    Limited Geo-Distributed Coordination: Most current control research focuses on optimizing a single data center's workload rather than coordinating fleets of geo-distributed data centers.\n    The Upstream–Downstream Prosumer Mismatch: Existing controls optimize upstream renewable matching without accounting for downstream waste heat reuse. Shifting flexible workloads to s - Facebook",
-        "text": "Energy Storage & Remaining Urban Integration Challenges\nWhile energy storage systems help buffer short-term solar and wind fluctuations, scaling renewable integration in urban data centers still faces three major hurdles:\n\n    Uncertainties vs. Deterministic Controls: Weather variables (solar irradiance, wind speed, ambient temperature) and IT workloads (varying by time of day and holidays) carry significant uncertainty. Most existing controllers use deterministic frameworks that assume perfect forecasts, which can lead to suboptimal or infeasible operation in practice—underscoring the need for robust optimization.\n    Limited Geo-Distributed Coordination: Most current control research focuses on optimizing a single data center's workload rather than coordinating fleets of geo-distributed data centers.\n    The Upstream–Downstream Prosumer Mismatch: Existing controls optimize upstream renewable matching without accounting for downstream waste heat reuse. Shifting flexible workloads to s&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EblJnU3FrNVRPUG5SVC14TG5hV0k2ZVJYMmdHeXo1Q0JWcjE4TUlpcHVjUkF3SHlubmRZZEhFYUduTWVGNDI5YzN4SV93TGhaMU5wSmVQdzdxSEZGSFpWazVReWFVaGxycTBsOVNrTmRZeXB1RzN1Zi0taG9pZw?oc=5",
-        "source": "Facebook",
-        "date": "Fri, 18 Dec 2026 21:46:11 GMT",
-        "iso_date": "2026-12-18",
-        "channel": "Facebook",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
         "title": "Technology is transforming healthcare and creating new opportunities for professionals who understand the connection between healthcare, data, and technology. 💻\n\nFrom artificial intelligence and data analytics to electronic health records and cybersecurity, health informatics is helping shape the future of healthcare.\n\nDiscover how a Masters of Science in Health Informatics degree can help you build in-demand skills, explore new career opportunities, and advance in this evolving field.\n\nRead more in the blog below. - Facebook",
         "text": "Technology is transforming healthcare and creating new opportunities for professionals who understand the connection between healthcare, data, and technology. 💻\n\nFrom artificial intelligence and data analytics to electronic health records and cybersecurity, health informatics is helping shape the future of healthcare.\n\nDiscover how a Masters of Science in Health Informatics degree can help you build in-demand skills, explore new career opportunities, and advance in this evolving field.\n\nRead more in the blog below.&nbsp;&nbsp;Facebook",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU0gwUm9fMUxlUVRJSTNZSzVhOUtiVEl0ams3aUg1cWhpMjV5bEZPN3A2NTFQZzRTN3o4MlYyZHA2MG91T05hZkFPeWxOaWRlZTYwVEpuUE5QNHdWTnUxUU0wcWxFeVFwZVl2Q01teS1vU2RMOTJBM245N3N2ZXhaeXlGMWs3OTQ3Y2RORGZ2V0VpZ0pFNnoyM1FUY0dyS0F1WTFhV1ljR3dWQzNwcmZDUlpRTWswN0psZjBiM3JwN3A5ZHhLdFRzX0pQa1FkTmdmYUZwMEItTEJoNVdNU0E?oc=5",
         "source": "Facebook",
         "date": "Wed, 16 Dec 2026 15:00:22 GMT",
         "iso_date": "2026-12-16",
+        "channel": "Facebook",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "Health Data Integration Services: Providers, Standards, and Real-World Solutions - Facebook",
+        "text": "Health Data Integration Services: Providers, Standards, and Real-World Solutions&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SaEFHbDYwZGFvaDdUZXBCd2NHdWJ5NHlwVUJHbE83clFuc2ZuQTNSaTJpeXBMUzVwTWY4OEpPQjFZaGM4dGRjYWVBODdMbFdzMkNrUjl3RE93R1c0R3djd2ZIcnJnTFRNRUM4YzIyaTc3ZDd1M0xGSQ?oc=5",
+        "source": "Facebook",
+        "date": "Thu, 17 Dec 2026 06:31:11 GMT",
+        "iso_date": "2026-12-17",
+        "channel": "Facebook",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "𝐅𝐢𝐫𝐦 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞𝐬 𝐟𝐨𝐫𝐞𝐢𝐠𝐧 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐢𝐧 𝐨𝐢𝐥 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲\n\nA technology company, CypherCrescent Limited, is gaining ground in the oil and gas industry, with a new study revealing that 80 per cent of organisations surveyed have partially or fully replaced foreign engineering software with its locally developed solutions.\n\nRead full story in the comments - Facebook",
+        "text": "𝐅𝐢𝐫𝐦 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞𝐬 𝐟𝐨𝐫𝐞𝐢𝐠𝐧 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐢𝐧 𝐨𝐢𝐥 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲\n\nA technology company, CypherCrescent Limited, is gaining ground in the oil and gas industry, with a new study revealing that 80 per cent of organisations surveyed have partially or fully replaced foreign engineering software with its locally developed solutions.\n\nRead full story in the comments&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdVZuWGhTX0wySUZtbThqNjQtbXV3cS1IWGNKbENfLUdNekc1NUNGWkVndDd1cnl1U3NQcTc1YmgxRE13SjdTVi1hSUt5cHhzZ0h6X3ExSm83Z1lVczFCMHdyRkxGOHlLcnp3QUdOZUpWQXRPVU93bXZUTk1ad2tzdWVlVXlLWDRieUFNYjVJWDByZ3FsRVRtT3ViZWVyenVtUHFyT2hFakJCWmRZT2lwT1RuMlEwTVd1UF9ROS1VUmtxeFZKbnE5X1otVC1oOHZBaWFGci01YjdhRExD?oc=5",
+        "source": "Facebook",
+        "date": "Sun, 20 Dec 2026 05:18:56 GMT",
+        "iso_date": "2026-12-20",
         "channel": "Facebook",
         "analysis": {
           "summary": [
@@ -676,12 +514,12 @@
         }
       },
       {
-        "title": "Kris Kringle LIVE, Season Finale, The Business of Christmas - YouTube",
-        "text": "Kris Kringle LIVE, Season Finale, The Business of Christmas&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR2Y2UG1oSm90OVRTbHl5YzN3VThQNU0tOEpPZ3VmSVdjX1VvNkRWT2RIeGtyWW9wNThRekJ5SkEzTVZTaHhBM2ZEQXBBOEkxTnNDQU5R?oc=5",
+        "title": "Everyone Is Canceling Claude! Anthropic Is Doomed - YouTube",
+        "text": "Everyone Is Canceling Claude! Anthropic Is Doomed&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xMm1DaWtuSmZMZVFnaGc2bWZDSjdGOURid3pvSzIxWWNqbVVTRkdUUTEwNUFCSWtYMkx6Tjd0VUJqaGJ4RGRwdUl3WGw1SExwS001b3dn?oc=5",
         "source": "YouTube",
-        "date": "Fri, 18 Dec 2026 21:03:01 GMT",
-        "iso_date": "2026-12-18",
+        "date": "Sat, 19 Dec 2026 18:00:26 GMT",
+        "iso_date": "2026-12-19",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -694,11 +532,11 @@
         }
       },
       {
-        "title": "IREN’s NEW SITE?! Plus, Hut 8 CEO Asher Genoot - YouTube",
-        "text": "IREN’s NEW SITE?! Plus, Hut 8 CEO Asher Genoot&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00dW5jcTlxZ0c4ZFNtcHMxaUR0U1pDTGRaV3pRTmNDRW9fSTl1czVnQ2IwbHhQZUhwb0FlUDZIdlhwaVRDdjlDVXEybWJ2Ymg3QlpSYXB3?oc=5",
+        "title": "Kris Kringle LIVE, Season Finale, The Business of Christmas - YouTube",
+        "text": "Kris Kringle LIVE, Season Finale, The Business of Christmas&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR2Y2UG1oSm90OVRTbHl5YzN3VThQNU0tOEpPZ3VmSVdjX1VvNkRWT2RIeGtyWW9wNThRekJ5SkEzTVZTaHhBM2ZEQXBBOEkxTnNDQU5R?oc=5",
         "source": "YouTube",
-        "date": "Fri, 18 Dec 2026 17:55:59 GMT",
+        "date": "Fri, 18 Dec 2026 21:03:01 GMT",
         "iso_date": "2026-12-18",
         "channel": "YouTube",
         "analysis": {
@@ -750,12 +588,30 @@
         }
       },
       {
-        "title": "If your CFO asked what poor data quality is costing your business, could you provide an evidence-based answer? Too often, we measure data quality through technical indicators without translating them into business and financial consequences. This Christm - LinkedIn",
-        "text": "If your CFO asked what poor data quality is costing your business, could you provide an evidence-based answer? Too often, we measure data quality through technical indicators without translating them into business and financial consequences. This Christm&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFhBUzlXbXZxZlNuLUJZUnU2UXE4TkhLQ3VITjdRYzdBcEpwUkstMkF3cnJHWnV5bDBlenpZcS11Ni1zbGZ0Z2FuOEFvTmRfNFl6TDFCUGt0TFRoOXhkbVRWb3Z3SHNzNTBjZkxRTXZzUWVHSE1uVjZHcGFQMXMzYWY5UnJDLWRoVjNYRWhmeXdiVEplaTJQTklFVDhCaTNtVm1qRUY4UzBWajVxZ0FJMGxPUVhiT0VPbjF1cHcwMU0?oc=5",
+        "title": "Fix your data before you trust your AI - FutureCIO",
+        "text": "Fix your data before you trust your AI&nbsp;&nbsp;FutureCIO",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YSVI3M1cwRDM0ek0yZHRjZjY2TnRGRVl5MXZRUXVsZ2JvbEVjUmRGR3hwRXg5dlJ0b1FTbjJnaTcxYXFIeTRkZi1uZkdYdm1nVUQ1Y1NqYTFkU0taNGFQODR5OVVSU2RnNGUwSVBRVQ?oc=5",
+        "source": "FutureCIO",
+        "date": "Tue, 22 Dec 2026 01:00:00 GMT",
+        "iso_date": "2026-12-22",
+        "channel": "News",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "A €200-per-month AI solution can be a poor investment for a small business. Not because the technology is too expensive, but because the business has underestimated the cost of making it work reliably. Consider three situations: - A distributor uses AI to reco - LinkedIn",
+        "text": "A €200-per-month AI solution can be a poor investment for a small business. Not because the technology is too expensive, but because the business has underestimated the cost of making it work reliably. Consider three situations: - A distributor uses AI to reco&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSHNjaEdEM0tIVGJMMlpXQlF4S29GNUVseTFBd0xUR3BER3JneF8zQzNTYUlYR2xkUmZzS0Q0ZHJXaHZpN3dpVkl0UlVXSFZramVnWjZPaWlRNWFCSnd3TWptVzhKLXFvQWFzcU1lc3otQU1kUUEyUlBER3VsdVRaY2FDVmpJTTBueXdqSjRmdmtkbER4QmdTYlhFZkZFMVR6VEJjU3JSSFNFRW1uS2hkV2lLeUdLM2RGUXIyTy1IMHhUZw?oc=5",
         "source": "LinkedIn",
-        "date": "Sun, 20 Dec 2026 11:48:21 GMT",
-        "iso_date": "2026-12-20",
+        "date": "Tue, 22 Dec 2026 11:13:00 GMT",
+        "iso_date": "2026-12-22",
         "channel": "LinkedIn",
         "analysis": {
           "summary": [
@@ -768,66 +624,12 @@
         }
       },
       {
-        "title": "It's so easy to start from the top. With the fancy, shiny stuff around agentic AI and generative AI. ⠀ And that's also how most people define AI nowadays. ⠀ However, there are, of course, other things underneath that need to work. ⠀ I think it's super important to re - LinkedIn",
-        "text": "It's so easy to start from the top. With the fancy, shiny stuff around agentic AI and generative AI. ⠀ And that's also how most people define AI nowadays. ⠀ However, there are, of course, other things underneath that need to work. ⠀ I think it's super important to re&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOREdkNDd6N2VxTExTMXQ5WGVtVDdCRGFaT21MVnhGSjF2UEtsRG1CNGpCaWpHeTZWS3phZVB6WkRHclRlZmJiRjZReHNCSEgzSXFDS1lyZUZna0I0NzJHMk9oSGR0VE1kZndxSjhsMjlTLUlCaUVTelh6UFpybnBQamt3R3NjVW1FV1hhTVUwV1poVlpHbERwY1JYbVd1YlBCdDQzRV8wVHFuUTZKQVE2X0NCZlR6TFZJdExfNFowSmxZOHRGeHc?oc=5",
-        "source": "LinkedIn",
-        "date": "Sun, 20 Dec 2026 12:03:09 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Data Readiness Explained: Why Your AI Agents Are Only as Good as Your Data - LinkedIn",
-        "text": "Data Readiness Explained: Why Your AI Agents Are Only as Good as Your Data&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNEptMURENWdtM3g3VDU4anVNT1c0NEpsVFFYbDBBZmJlM0QxRHlOSjdFdWZOeTdZTFBqTURIRllJVjNWMzFHX3ZyNHpRVFZJbHBjN0diT1pCRXlpWXpWOFoyU1ZTX2lWN1dGNFMzY2RfenlhSkNGbHhseUgyeGg5eV9XaXQxWXFBZ0FaWXVoNWlROEg3X1dETTIzSDBlM2ZZRXh3?oc=5",
-        "source": "LinkedIn",
-        "date": "Mon, 21 Dec 2026 13:45:03 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Avoiding Costly AI Failures: The Boardroom Blueprint | by Shailendra Kumaar | AI Simplified in Plain English | Dec, 2026 - Medium",
-        "text": "Avoiding Costly AI Failures: The Boardroom Blueprint | by Shailendra Kumaar | AI Simplified in Plain English | Dec, 2026&nbsp;&nbsp;Medium",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONHpWR3RrcDNnOS1fYmJOOXlNOWJMOFZQamtHTVU2YU4zQV81NmtvaDlwSVdQeDhOQVhDdmQzUnY3SFZhc2hGYWpBd1B0ZXYwblA1VFdKMWtBVDhJeVo5bG5GbkdfQ3RBQUdlY21HLWd5TEFFMnpQRHE2NGR2VE50M1U2cjRJaXk3dnRHcG13TlhWcHVzQWhqSjE4YjRCZmdITFpoU1YtT0p3dnYwcnNlUUxZRDY?oc=5",
-        "source": "Medium",
-        "date": "Mon, 21 Dec 2026 07:19:36 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "Medium",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "How To Make Insane 3D Websites With Claude Code (GitHub's #1 Tool) - YouTube",
-        "text": "How To Make Insane 3D Websites With Claude Code (GitHub's #1 Tool)&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GN3JXOVI0STFnMEZFZ2kxX2hybVduMDViOWhkWVZMQk1BN25kX08xcm1SQXRuOE5VcWxnVGlUbjd4R0NYc1hIbzNPWXV3cFJhYnB5MS1R?oc=5",
+        "title": "Funeral for Brooklyn Chef Jacky Liang after deadly subway beating - YouTube",
+        "text": "Funeral for Brooklyn Chef Jacky Liang after deadly subway beating&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tblRjdG8tMUVFdkZMaWVvN0FoT1NuNnppQUtIQkw1RWpxaHRFSjJkRkYtSjdIai1ScmVZOUU4YXZOeXptcUdwdkNXR0lNNnZkSG1CMF9B?oc=5",
         "source": "YouTube",
-        "date": "Tue, 15 Dec 2026 16:10:31 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Fri, 18 Dec 2026 17:20:29 GMT",
+        "iso_date": "2026-12-18",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -846,8 +648,8 @@
         "text": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer&nbsp;&nbsp;Google Research",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllOODlNcmN0Y1pPYzlZeVZYVWtucUtUNWhkOXFBTTU4OXpQbG9uTlRYb0xyT1A2eTBHWmp1akgzMU5UREdJaTVVeFgtSWNBdVE4bmRxajRFb0FGRW9INDl2XzRQOVRnNEU4QVdlVGxUSUVQQm0zdmlCVU5XY0tNeC1hOV9iZEs2d2lPZGRWcXlXYmJueF8zREpvdw?oc=5",
         "source": "Google Research",
-        "date": "Fri, 18 Dec 2026 16:56:43 GMT",
-        "iso_date": "2026-12-18",
+        "date": "Tue, 22 Dec 2026 21:21:35 GMT",
+        "iso_date": "2026-12-22",
         "channel": "News",
         "analysis": {
           "summary": [
@@ -860,31 +662,13 @@
         }
       },
       {
-        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer - LinkedIn",
-        "text": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVl6bklRSk90aDdoRlFfb2FRa2FmbXA1VFVOMHVoNEdVVmk5a2FiMWtOZFRGSm52SThSWXA0U052M3hPNHF3bUV2WmJxcENmak5ab3BHX0p2cm9YeF9fT0JIbURZdXNaZ1pFdV9lQS1MOWNxUGNNYXNBOTExLTFUbUZHaUM4Szd0bFdEVTdxMnE1T0I0aEpnTTY1NnNmT2ZqTXcxMVhyaVlTeU5RbEFsOXlFampCQ18zVUE?oc=5",
-        "source": "LinkedIn",
-        "date": "Mon, 21 Dec 2026 03:13:07 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "What if the world’s biggest AI companies decided to slow down development of their most powerful models?\n\nFor other businesses, it could seem like an opportunity to catch up.\n\nThere’s been a growing debate about whether AI development is moving too quickly, particularly as concerns about safety and oversight increase.\n\nBut as our SVP Simon Ninan explains in CDOTrends, many enterprises are still grappling with challenges that have little to do with the next big AI breakthrough.\n\nThey’re trying to move projects beyond the pilot stage, establish reliable data governance, and figure out how much independence AI agents should have.\n\nThose challenges need attention regardless of how quickly new models are developed.\n\nRead more about why AI’s pace should be seen as a chance to strengthen the foundations needed to deploy it responsibly: https://htchivantara.is/49moCw3 - Facebook",
-        "text": "What if the world’s biggest AI companies decided to slow down development of their most powerful models?\n\nFor other businesses, it could seem like an opportunity to catch up.\n\nThere’s been a growing debate about whether AI development is moving too quickly, particularly as concerns about safety and oversight increase.\n\nBut as our SVP Simon Ninan explains in CDOTrends, many enterprises are still grappling with challenges that have little to do with the next big AI breakthrough.\n\nThey’re trying to move projects beyond the pilot stage, establish reliable data governance, and figure out how much independence AI agents should have.\n\nThose challenges need attention regardless of how quickly new models are developed.\n\nRead more about why AI’s pace should be seen as a chance to strengthen the foundations needed to deploy it responsibly: https://htchivantara.is/49moCw3&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS21JZF83YlVGYmZlaG9JNzRHOHpLNHNTUXNwNWh0RXlSd21FWTRxbnNsM1lqZXdBcERYQW9tbkpjMlh6ektaRHVHNnFRVGplZGx4dW1qNkg5aG1JVWplNWp6WlMxVmprV0o2ZW9tTW1DMGpXNzdXcmxMeW03UjlyYkY2OGEwYWVlOHN1QUlTM2ROUHZiOG4xeHJzNVVwajhUWXMtR3hsMjJHZlhRZDJCbHh3MTlhYm9hZEpSNGVCNG9fY2pza09RMzFpNFFMMGdFSWtHM29jdlZOb1VQ?oc=5",
-        "source": "Facebook",
-        "date": "Tue, 15 Dec 2026 21:45:02 GMT",
-        "iso_date": "2026-12-15",
-        "channel": "Facebook",
+        "title": "Lucidean Raises $44M to Break the Data Bottleneck Inside AI Data Centers - AI Insider",
+        "text": "Lucidean Raises $44M to Break the Data Bottleneck Inside AI Data Centers&nbsp;&nbsp;AI Insider",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnYwYlBQdHRfRTIzLTV0ei1iM1gxLWpUQlAxLUtBaTBvSWxERUpsbmpUN2NVTURZOUFVS3Z6TjFBR2JjWWllakwwUUVTNVl6bFNGVi1xSW85ZWx1WjFmUnBuNmIxaVJFckhQRVlEWVJkYmE3czNIcUxIaHJvckJQN3ZTamJ2Zko2WEMxMnM2dThGSlEtNTVLbVJnS04xZV9nNWFYR2hHRXozNENuMVE?oc=5",
+        "source": "AI Insider",
+        "date": "Fri, 18 Dec 2026 07:42:36 GMT",
+        "iso_date": "2026-12-18",
+        "channel": "News",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -914,12 +698,30 @@
         }
       },
       {
-        "title": "The $2.2bn detour of the state’s most brutal bottleneck is hours from officially opening, with hordes of holidaymakers set to save chunks of travel time. https://bit.ly/4jGwzCj - Facebook",
-        "text": "The $2.2bn detour of the state’s most brutal bottleneck is hours from officially opening, with hordes of holidaymakers set to save chunks of travel time. https://bit.ly/4jGwzCj&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc2VzTlpoeW5ldVNRT1NwTDBVekVQRnZvWl9Pek1JQ3BhTjQwR0RuT3hBWU50eXM5cDBOUklrelNBdkdDNDhTdTdfUUd0OTl3VVlZMXJaYWt6LWN5RzVBMHBEbE9fZTVmVnV5Sy03dnpQOEVHZFA3MS1hU08yR3k1YlR4Y2lFZXRsTE9yWUJEcTl6eDFMdWJkQTRoZV9rMkFjcjhMa2tGTjNUWWlkblhPZXVsaXJ1RGp2YWdXTjY1c3BkczhEa1pCY3B4Q2hSSWdCT19qQm9uSUhzSFF0NWI0cHhjUTM?oc=5",
+        "title": "During peak season, Black Friday volume can double a typical month's shipments—pushing massive volume through a network designed for steady-state flow 10 months out of the year. \n\nAnthony Robinson, Founder & CEO of ShipSceince, explains why lost and damaged claim rates jump from 4–5 per 1,000 to 7–8 per 1,000 in November and December and why the real bottleneck isn't automation, it's the human choke points at distribution centers. - Facebook",
+        "text": "During peak season, Black Friday volume can double a typical month's shipments—pushing massive volume through a network designed for steady-state flow 10 months out of the year. \n\nAnthony Robinson, Founder & CEO of ShipSceince, explains why lost and damaged claim rates jump from 4–5 per 1,000 to 7–8 per 1,000 in November and December and why the real bottleneck isn't automation, it's the human choke points at distribution centers.&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMF9mTFBfeUxBQk1BVjFuajAzN08wUm5oX0pQLUpZT3lrTnNRaUg2eTljR2YzNWRlemVmaHFRVUFoM3dXQXhTcG45Zm5BYXoxOG9LUHNrZ0lJZVFlNzlsS21SNkNDaTVPaTRScjU0WTc2cWowMjRydHpJZUxvUVF5dTJvRXd6dV9vbFEtWHU4VlFnLWx1UEpKNUM3enJWdi1UQzl6WmYzd2g3SEhMYVdXczFEMk11bGJZMTFoZ2N1LWNxaFJUM1dRb3JWamFMWUU1VmFyam5vclhDUQ?oc=5",
         "source": "Facebook",
-        "date": "Wed, 16 Dec 2026 04:43:13 GMT",
-        "iso_date": "2026-12-16",
+        "date": "Mon, 21 Dec 2026 21:16:02 GMT",
+        "iso_date": "2026-12-21",
+        "channel": "Facebook",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "What is an MCP Server? Connect AI to Power BI in 3 Minutes\n\nWhat is an MCP server, and how do you connect AI to Power BI? In 3 minutes: what the Model Context Protocol is, what Microsoft's Power BI Modeling MCP Server (preview) can do, how to connect it from VS Code or Claude Desktop, and a live example creating a DAX measure and running a DAX query with plain English.\n\n1-to-1 training: www.alidataanalytics.com\n\nNote: the Power BI Modeling MCP Server is in preview, so steps may change. Back up your .pbix before letting an AI edit your model.\n\nCHAPTERS\n0:00 Intro\n0:14 What is MCP\n0:47 The Power BI MCP server\n1:16 How to connect\n1:55 Live example\n2:38 Tips\n\nAli Data Analytics - Turning Raw Data into Actionable Insights\nInstagram: @dataanalytics00 | Facebook: @alitheanalyst | LinkedIn: linkedin.com/in/ali-ahmad-133315249\n\n#alidataanalytics #PowerBI #MCP #AI #DAX #DataAnalytics #PowerBITutorial - Facebook",
+        "text": "What is an MCP Server? Connect AI to Power BI in 3 Minutes\n\nWhat is an MCP server, and how do you connect AI to Power BI? In 3 minutes: what the Model Context Protocol is, what Microsoft's Power BI Modeling MCP Server (preview) can do, how to connect it from VS Code or Claude Desktop, and a live example creating a DAX measure and running a DAX query with plain English.\n\n1-to-1 training: www.alidataanalytics.com\n\nNote: the Power BI Modeling MCP Server is in preview, so steps may change. Back up your .pbix before letting an AI edit your model.\n\nCHAPTERS\n0:00 Intro\n0:14 What is MCP\n0:47 The Power BI MCP server\n1:16 How to connect\n1:55 Live example\n2:38 Tips\n\nAli Data Analytics - Turning Raw Data into Actionable Insights\nInstagram: @dataanalytics00 | Facebook: @alitheanalyst | LinkedIn: linkedin.com/in/ali-ahmad-133315249\n\n#alidataanalytics #PowerBI #MCP #AI #DAX #DataAnalytics #PowerBITutorial&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1pERGZvcGNydXlnOUFsRWJZZ19TZDZQVTlPTWlZSmZWdkhRTkg0MlFXdFRrT0t6WklDc1ZSQTlrUlFZMGFEQlhOMFAtX0ZyNmdKbmxmZWpLMWlXOEN3c0tRQ0VielgzZnF5XzVUby1zYmdRT1NOczVUUmdhTnR4bjVwREVVcWNSVVRyZjlSSFBfcDk4ZFotaWJyQzJrTUhzcHdXX1FNM2h2T3kzS1pDX1R5RkxtUEZzSWRrNS14Q0tIZXI2Y1BJMEF3bTF2U0lSNFJXNV9jQXIyd3ZC?oc=5",
+        "source": "Facebook",
+        "date": "Sun, 20 Dec 2026 13:31:15 GMT",
+        "iso_date": "2026-12-20",
         "channel": "Facebook",
         "analysis": {
           "summary": [
@@ -968,6 +770,24 @@
         }
       },
       {
+        "title": "AI System Design Interview: Design a Scalable LLM Chat Application | by Zayd Islam | Dec, 2026 - Medium",
+        "text": "AI System Design Interview: Design a Scalable LLM Chat Application | by Zayd Islam | Dec, 2026&nbsp;&nbsp;Medium",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3dmVHR5MXJZeHNUeVhuN0JpMXpxXzU1R2JsR3dlQnJlOEk3TDlQaDRnSmRvZWdlaXJ5eFdFcDZ1TU1IVGc5WFZXWWIxX1RrVFlmQVlLMC1sVXhPclBPNjhReGNrNXdWUDl6NzUwdVNsdllfd0FqM3F4UmFaa1FxYWozeTlYUDI2bnRzOFdBaHg4Q3VuS1gzQlRBV0NQWWRqWmsyc1JXaHFCUTdpS1Nn?oc=5",
+        "source": "Medium",
+        "date": "Mon, 21 Dec 2026 01:50:05 GMT",
+        "iso_date": "2026-12-21",
+        "channel": "Medium",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
         "title": "#NGIPredictions2027 : Agentic AI, CPU Demand & the Power Bottleneck - YouTube",
         "text": "#NGIPredictions2027 : Agentic AI, CPU Demand & the Power Bottleneck&nbsp;&nbsp;YouTube",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YSGNFeml0ZVJIU0tlUVY0enRlNDh6VTNnaDFlYmVPb09xamVQTF94MmJBeC1fQWZqS240cFBvd3FjQUZpQnUtckdvNTFiRHA5V1ZoUkVn?oc=5",
@@ -986,12 +806,12 @@
         }
       },
       {
-        "title": "Can AI Cut Drug Development by Over 50%? - Foresite Labs x Standard Model - YouTube",
-        "text": "Can AI Cut Drug Development by Over 50%? - Foresite Labs x Standard Model&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzTXd2bS15NDdtaDRKbWJBQlNsVnJnRmZINmJTMzFWVnNJTGFSRmR3UUQ1ckNWd0pCdGlkWTQyZGR4TkNES1VXT0RJOWsxYUFIRWtkdFhR?oc=5",
+        "title": "Stop the IT Cold War: How to Automate Governance in 2026 - YouTube",
+        "text": "Stop the IT Cold War: How to Automate Governance in 2026&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KNmJoWlNkaVk5SEhSUnBkT3RtYXpZYmVGeDFoLUFwbTFOUy1OM3kxUVNFdW9Bd25EYnBXOHdoT1lqSUNJajZCNGQ0THdhNTdOUUhYNkpn?oc=5",
         "source": "YouTube",
-        "date": "Tue, 15 Dec 2026 16:00:08 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Wed, 16 Dec 2026 01:47:42 GMT",
+        "iso_date": "2026-12-16",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -1004,12 +824,12 @@
         }
       },
       {
-        "title": "Stop the IT Cold War: How to Automate Governance in 2026 - YouTube",
-        "text": "Stop the IT Cold War: How to Automate Governance in 2026&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KNmJoWlNkaVk5SEhSUnBkT3RtYXpZYmVGeDFoLUFwbTFOUy1OM3kxUVNFdW9Bd25EYnBXOHdoT1lqSUNJajZCNGQ0THdhNTdOUUhYNkpn?oc=5",
+        "title": "Why Your AI is Failing: The Silent Tax of Legacy Middleware - YouTube",
+        "text": "Why Your AI is Failing: The Silent Tax of Legacy Middleware&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QNkxadDdObVFwdjA5T0w1dGZmSnV6Z3BqMVVZS1lkUkNSNjJSODJ4MzdlclFDYmpyMGs3RXNYUTZTSEtyWGJfNnplcWxLb2Y0ZG52bWZn?oc=5",
         "source": "YouTube",
-        "date": "Wed, 16 Dec 2026 01:47:42 GMT",
-        "iso_date": "2026-12-16",
+        "date": "Thu, 17 Dec 2026 09:47:41 GMT",
+        "iso_date": "2026-12-17",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -1042,30 +862,12 @@
         }
       },
       {
-        "title": "Self-service AI dashboards put data access rules to the test - TechTarget",
-        "text": "Self-service AI dashboards put data access rules to the test&nbsp;&nbsp;TechTarget",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnlSLXl5RGJ6OV9uWDlnNnJxTXNOMHNwMUx3VUE2S2h3UWx3ZzAzTThXSDczVzBwcnNfc3MxUFV5THhOZG9mV1k4VGhCTEJUUUhacXA3TTdNYW93VXlzUklEWE5SWWw4ci1XSF9aWkFaSEFiZnhWaFprQ3Q5UXlvSzBwaGxKbjlOYWdROFQ0ZGR0akh5aFVxdGpvcURXTlZ3WEE?oc=5",
-        "source": "TechTarget",
-        "date": "Mon, 21 Dec 2026 21:23:29 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "News",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Bauhinia Search Partners New York City Metropolitan Area - LinkedIn",
-        "text": "Bauhinia Search Partners New York City Metropolitan Area&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRml1VmRoUnVPTFc2Q093Q3BoTnhQMDIycEp3U2JxdENicFlUR1VsRFQ5RjR6UXRfcXNXOXRrTUNzZ3ZGOVljbzlzaDJua3U2d2xHckF2RG5BRkoxQzVubkNxdjU5QTNPaE1CTFhOTjQtaW5mcGRNTTdxbFRNY01RbGNFVWRyVFVXSEY1SEVUV0JvbmZMRjhOTnZLRndmbTYz?oc=5",
+        "title": "Your AI can access factory data. Does it understand what that data means? 🤔 An agent connects to production, maintenance and quality systems. Then someone asks: “Why did performance drop?” Before answering, a few things need to be clear: 🏭 Does prod - LinkedIn",
+        "text": "Your AI can access factory data. Does it understand what that data means? 🤔 An agent connects to production, maintenance and quality systems. Then someone asks: “Why did performance drop?” Before answering, a few things need to be clear: 🏭 Does prod&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjF3OEM3MTBhQ193eGg0cU9aZy1hRWFDZEtnd3FyMHZNY3VuckJRUmJZV3U3Q0h0RDFqTUVqNzlEaEZfMG9fNHJ0VXlENjB5Zl9iSVFiaXFPYTliZXVUdWsyeTNBNHF0dllWX2gzU1EtOUVfSVZhOC1UWENSOFlxZmRHSjI4a1N4RzBxa2trYWN5TGhvSDNTOFRsN2J2SkhPdEY1ZlpZb1RpQm14SzVQLUtLVWpPbzRRQTIyNEQ0eEE?oc=5",
         "source": "LinkedIn",
-        "date": "Wed, 16 Dec 2026 05:48:24 GMT",
-        "iso_date": "2026-12-16",
+        "date": "Fri, 18 Dec 2026 05:33:47 GMT",
+        "iso_date": "2026-12-18",
         "channel": "LinkedIn",
         "analysis": {
           "summary": [
@@ -1085,24 +887,6 @@
         "date": "Fri, 18 Dec 2026 22:20:32 GMT",
         "iso_date": "2026-12-18",
         "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "What is an MCP Server? Connect AI to Power BI in 3 Minutes\n\nWhat is an MCP server, and how do you connect AI to Power BI? In 3 minutes: what the Model Context Protocol is, what Microsoft's Power BI Modeling MCP Server (preview) can do, how to connect it from VS Code or Claude Desktop, and a live example creating a DAX measure and running a DAX query with plain English.\n\n1-to-1 training: www.alidataanalytics.com\n\nNote: the Power BI Modeling MCP Server is in preview, so steps may change. Back up your .pbix before letting an AI edit your model.\n\nCHAPTERS\n0:00 Intro\n0:14 What is MCP\n0:47 The Power BI MCP server\n1:16 How to connect\n1:55 Live example\n2:38 Tips\n\nAli Data Analytics - Turning Raw Data into Actionable Insights\nInstagram: @dataanalytics00 | Facebook: @alitheanalyst | LinkedIn: linkedin.com/in/ali-ahmad-133315249\n\n#alidataanalytics #PowerBI #MCP #AI #DAX #DataAnalytics #PowerBITutorial - Facebook",
-        "text": "What is an MCP Server? Connect AI to Power BI in 3 Minutes\n\nWhat is an MCP server, and how do you connect AI to Power BI? In 3 minutes: what the Model Context Protocol is, what Microsoft's Power BI Modeling MCP Server (preview) can do, how to connect it from VS Code or Claude Desktop, and a live example creating a DAX measure and running a DAX query with plain English.\n\n1-to-1 training: www.alidataanalytics.com\n\nNote: the Power BI Modeling MCP Server is in preview, so steps may change. Back up your .pbix before letting an AI edit your model.\n\nCHAPTERS\n0:00 Intro\n0:14 What is MCP\n0:47 The Power BI MCP server\n1:16 How to connect\n1:55 Live example\n2:38 Tips\n\nAli Data Analytics - Turning Raw Data into Actionable Insights\nInstagram: @dataanalytics00 | Facebook: @alitheanalyst | LinkedIn: linkedin.com/in/ali-ahmad-133315249\n\n#alidataanalytics #PowerBI #MCP #AI #DAX #DataAnalytics #PowerBITutorial&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1pERGZvcGNydXlnOUFsRWJZZ19TZDZQVTlPTWlZSmZWdkhRTkg0MlFXdFRrT0t6WklDc1ZSQTlrUlFZMGFEQlhOMFAtX0ZyNmdKbmxmZWpLMWlXOEN3c0tRQ0VielgzZnF5XzVUby1zYmdRT1NOczVUUmdhTnR4bjVwREVVcWNSVVRyZjlSSFBfcDk4ZFotaWJyQzJrTUhzcHdXX1FNM2h2T3kzS1pDX1R5RkxtUEZzSWRrNS14Q0tIZXI2Y1BJMEF3bTF2U0lSNFJXNV9jQXIyd3ZC?oc=5",
-        "source": "Facebook",
-        "date": "Sun, 20 Dec 2026 13:31:15 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "Facebook",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -1150,30 +934,12 @@
         }
       },
       {
-        "title": "\"Using AI is mandatory. Refusing has consequences:\" Exasperated employees speak out after Paradox finally shows its hand - Reddit",
-        "text": "\"Using AI is mandatory. Refusing has consequences:\" Exasperated employees speak out after Paradox finally shows its hand&nbsp;&nbsp;Reddit",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkFsWDFSNHdkd2lRRmcwSjd5VUh0bmk1QnpvczBCYlQ4YzVpWDVkUXJxbXlzNGp4VkxwQTllSm5xV1B3YTdyTVZYczU5eGQ5dGYtaFJyOWFKZjZRY3p0d1k3dDJpYnpocFNTRk8yXzFMU1JiOXBQVWxvOFBDMF93WUhZRHBvZnBPdnRyRUVYako2ekdDNll0NElyeDVnZw?oc=5",
+        "title": "We’re converting from a SQL database and Tableau to Fabric and PowerBI. Here’s our gingerbread house! - Reddit",
+        "text": "We’re converting from a SQL database and Tableau to Fabric and PowerBI. Here’s our gingerbread house!&nbsp;&nbsp;Reddit",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTl90TjRFVlZHZGlfNTdaeHBiTDBhVHVta2tzeEFlc3IwYl9MOGtzdEdIUG45QjBYSlZwdzNmZ2xFQ2JMclpuME9OZ0ltUEEySElWS2FwZHBrOG9tNDMyNEcwdC1LVEtPNGRBekg3bml6cGJ4MXlqNjVhUU8wYkhQUVV3c2VKRFc0QVJUTHhseDBtd01IVTBPX196Uk8tTlRzdl9fV3B2UXVPZw?oc=5",
         "source": "Reddit",
-        "date": "Thu, 17 Dec 2026 20:08:47 GMT",
-        "iso_date": "2026-12-17",
-        "channel": "Reddit",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Are we taking shortcuts with BI just because AI makes it possible? - Reddit",
-        "text": "Are we taking shortcuts with BI just because AI makes it possible?&nbsp;&nbsp;Reddit",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0twdzdGUXlGaG5TVlF5TlJvejBCVWI4U0hRMTZNeV8yaHhURjhvaEl0U3gtak4zM1VlN05LQWh2VXhBS0sxOFhId0hmMHdrQ0JybzVyY1plQkdIYWduRmI2VE1ibXh6bTVrd1VIQ3FPdkp4MklhSmR5Rkwwa0lRWFVOMGcxSjkzc3RfN1lkR0dlUHEyOTJ1Rm82NTFERnY2Qmc?oc=5",
-        "source": "Reddit",
-        "date": "Sun, 20 Dec 2026 20:43:37 GMT",
-        "iso_date": "2026-12-20",
+        "date": "Sat, 19 Dec 2026 03:14:16 GMT",
+        "iso_date": "2026-12-19",
         "channel": "Reddit",
         "analysis": {
           "summary": [
@@ -1278,12 +1044,12 @@
     ],
     "data mesh federated query": [
       {
-        "title": "Transition from equipment to integrated solutions - LinkedIn",
-        "text": "Transition from equipment to integrated solutions&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnlvRFM2QkJ4LTVzT3VrMC1UWlY0MTlxOEIwOFZuSUtQNlVfcjhwRy1pMjJ0MjcyQWxqLXFucmQ0ckJkTDZpZllVeEY5Qi15dktNbWJYT2oyeTBYT0VyVXVBUU1mODgyYmFfR2c0VmQxcUo4Y3pkbGNuamFiN2gyN3JlZThpV2FweDB2SGFQNWlORzZzRUNHRnZfbzVGMmVscGRTY1VrTXJKZFpjc2Q2aTVoUWphek15NGhKaWJMWnE0QVJLLVExUzZxc0NxZnl1TDJpcmJZWEg4dw?oc=5",
+        "title": "Preparing Manufacturers for Industry Transformation - LinkedIn",
+        "text": "Preparing Manufacturers for Industry Transformation&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUpJWm02RV9Yd3BGdTZiX1J1Wlg4VUlmWXhPRDVjZVRtZG5xM0RQTFZVdms5V0QyM1ItSFFNYUZXcTdjLWQzeXNjR1drakJpRlotNmNtTkNLelZzek9CNFI2TXQyZEFiN1pGamtTcm9VczdqTnpiaVU1UUlzM3NncjlVQ2M5OVBFb2g3QUwwelhHbzZodVpSZjNHZHBCaVoyZ3QyWkEwa0Rjb3c4b3lHa1BPY3hwQlRqQVY3SHItdEpReWZxRFhnNWdtX0JNNHA2WGc?oc=5",
         "source": "LinkedIn",
-        "date": "Mon, 21 Dec 2026 05:26:15 GMT",
-        "iso_date": "2026-12-21",
+        "date": "Fri, 18 Dec 2026 17:48:08 GMT",
+        "iso_date": "2026-12-18",
         "channel": "LinkedIn",
         "analysis": {
           "summary": [
@@ -1296,12 +1062,30 @@
         }
       },
       {
-        "title": "Amsterdam extruded from lidar, every building site igniting the day work starts and cooling the day the building opens. White has just broken ground, red is nearly finished.\n\nThe register holds 10,705 build events. 3,060 fall inside this frame - 5.2 by 8.3 km of the centre - and 2,914 of those sit on a real AHN5 height. The other 146 are drawn at the 9.6 m median, marked as a guess on screen. Heights are exaggerated six times, also on the frame, because at true scale this is nearly flat.\n\nLive sites in frame peak at 896 in May 2019 and end at 147. Not a slowdown: the register still logs 555 starts in 2023, 640 in 2024, 589 in 2025. The building left this rectangle, out to IJburg, Zuidas and Havenstad.\n\nData: BAG lifecycle (Kadaster), AHN5 lidar, roads OpenStreetMap. Starts in 2010 because that is when the register was populated.\n\nInstagram: https://www.instagram.com/milanjanosov_science/\n\n𝐓𝐡𝐞 𝐍𝐞𝐰 𝐒𝐜𝐢𝐞𝐧𝐜𝐞 𝐨𝐟 𝐌𝐚𝐩𝐬 - https://www.thenewscienceofmaps.com/\n\n#amsterdam #netherlands #lidar #ur - Facebook",
-        "text": "Amsterdam extruded from lidar, every building site igniting the day work starts and cooling the day the building opens. White has just broken ground, red is nearly finished.\n\nThe register holds 10,705 build events. 3,060 fall inside this frame - 5.2 by 8.3 km of the centre - and 2,914 of those sit on a real AHN5 height. The other 146 are drawn at the 9.6 m median, marked as a guess on screen. Heights are exaggerated six times, also on the frame, because at true scale this is nearly flat.\n\nLive sites in frame peak at 896 in May 2019 and end at 147. Not a slowdown: the register still logs 555 starts in 2023, 640 in 2024, 589 in 2025. The building left this rectangle, out to IJburg, Zuidas and Havenstad.\n\nData: BAG lifecycle (Kadaster), AHN5 lidar, roads OpenStreetMap. Starts in 2010 because that is when the register was populated.\n\nInstagram: https://www.instagram.com/milanjanosov_science/\n\n𝐓𝐡𝐞 𝐍𝐞𝐰 𝐒𝐜𝐢𝐞𝐧𝐜𝐞 𝐨𝐟 𝐌𝐚𝐩𝐬 - https://www.thenewscienceofmaps.com/\n\n#amsterdam #netherlands #lidar #ur&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc25wWC1rYXQ4MXZaazhWSWJJUGpKQnk2ZVYzbTFob2ZWLVRnM0hJeC1kSDlWLWZWNkQ1OHQtZ1RCTnRFN251Uk81cUhtMXpUOUhGYVczNkl4S1JRMTlZOW5ZQmlvby1aS2xiVE40ZXd3N0hTOXkwUTJXYlFmbl96aVJBYjh2X3NmclN4WkhHaFRtTHR3Tlg0ZFI0aG9vdjJxVGJFXzlPM3ZsYXh5cDk3S0x3LThwcjdrTUZ3SGNjeUpDUHpXd0YwTE1wbzVtenI1MWhwM2dSWGNqdXF1WWJlX1Ytcw?oc=5",
+        "title": "Ritesh Tarway - LinkedIn",
+        "text": "Ritesh Tarway&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GUWlLNl9vQzlJaTlieFVVeFFONFB3ekpXRnFLVmJwR0lzQ2VIVWgzRklabU9pdzlUdmp4Z2FEWjgxVlJXY0wzRUZKUQ?oc=5",
+        "source": "LinkedIn",
+        "date": "Sat, 19 Dec 2026 08:00:00 GMT",
+        "iso_date": "2026-12-19",
+        "channel": "LinkedIn",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "Your AI just got a sense of place.📍 \n\nWith new MCP support for ArcGIS, AI agents can access trusted geospatial data to find locations, assess risks, and deliver more informed insights. \n\nExplore this and more in the latest geospatial AI updates. https://bit.ly/4jJUReF - Facebook",
+        "text": "Your AI just got a sense of place.📍 \n\nWith new MCP support for ArcGIS, AI agents can access trusted geospatial data to find locations, assess risks, and deliver more informed insights. \n\nExplore this and more in the latest geospatial AI updates. https://bit.ly/4jJUReF&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeXRzS3RvSEhkSFRjR1k3MEJ3VnFmQlphRVBUaVR3OTVlamlnVkRWX0FpSHVZWXV6LWxYVWEzU2RFU28wMzVySlVpQTA4a0ZsaTlhRVhsbDQ4WjVHQ2tlZmNhVzUwWjQyQWlVQVA1UlJnZDlyRXZmX21mUnIwenQ4ZDdVeV9PdzE3N2RpakNBc1pGMU0tVW02LVlTLVhpSE12VjJPcVZua0ZhNjdfaGQ5TVlMcjQwVjVZUDJTTEZFbGZWbEsyNk12bEVmdHRselFPdFE?oc=5",
         "source": "Facebook",
-        "date": "Tue, 15 Dec 2026 12:30:18 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Sat, 19 Dec 2026 11:24:53 GMT",
+        "iso_date": "2026-12-19",
         "channel": "Facebook",
         "analysis": {
           "summary": [
@@ -1350,6 +1134,24 @@
         }
       },
       {
+        "title": "Cross-Engine Data Governance with Unity Catalog | by Kanerika Inc | Dec, 2026 - Medium",
+        "text": "Cross-Engine Data Governance with Unity Catalog | by Kanerika Inc | Dec, 2026&nbsp;&nbsp;Medium",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3JSSEsxQ0szbl9yU1RLY2dPcnZWeHEzM0dmeXRwNnNEaVJodGduN0t6ZTZkdHVCd3BKSUNfNnJqaTIyNzNDcmZZVThRQ0NqTmpNLTM1MUVSSlhwbE1GRmQ1MFAxZ0RpVW1PdmFBa0dkOFhIaV91X3NIZmlNUmtVQ1JaejEwYkk5U25zM3R5NXVvX0U?oc=5",
+        "source": "Medium",
+        "date": "Wed, 16 Dec 2026 12:27:51 GMT",
+        "iso_date": "2026-12-16",
+        "channel": "Medium",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
         "title": "DS 12 | Modern Data Platform | Build vs Buy & Vendor Lock-In | Data Strategy | Uplatz - YouTube",
         "text": "DS 12 | Modern Data Platform | Build vs Buy & Vendor Lock-In | Data Strategy | Uplatz&nbsp;&nbsp;YouTube",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02MThfd3JGNHA2NHphNlN3bGZadlpweTM2b2hDTGVNbS0xMndsMHAzUmQ2SkV5a1V0cUdhV2dROTNGY2hfQWk3d29BV3BnRGFGdVBjcjFB?oc=5",
@@ -1370,48 +1172,30 @@
     ],
     "data lake migration failure": [
       {
-        "title": "Uber moved its entire batch data lake from on-prem Hadoop to #GoogleCloud: 750 PB of data and 1.5 million cores of compute. The migration took about three years, and the last on-prem zones were switched off in November 2026. ⠀ About 99% of the migrat - LinkedIn",
-        "text": "Uber moved its entire batch data lake from on-prem Hadoop to #GoogleCloud: 750 PB of data and 1.5 million cores of compute. The migration took about three years, and the last on-prem zones were switched off in November 2026. ⠀ About 99% of the migrat&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzhXSGlWSExPVFM5Mk04Z1hoWnRnUFpEelVNSnFHeWZncWlxSzFOdzZwTllfQldnaWZuSjJaemRyUU8yOEFCeVFyc29YcWY3anNWSWtEMFlDWGR5M2lrY1cwLXJpWHdqWHFaQWN3UkMwbjYtdlk5Tm1zZ2l4SnlxM0lqb3h3bjVQRWF5M1lIdEpycVdkMnRJTXZJWmJlYjJ1VVRldDlESXJBZw?oc=5",
+        "title": "Signs of Failing Natural Systems - LinkedIn",
+        "text": "Signs of Failing Natural Systems&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTNLXzNoTmdVaF8wQXcyaG1PbnZnZ0JxbEE4TC01NjVlcnZxdFFoS3owNWJEMjFZUGlTcHZVTl8tQUlja3A2aFRVN2VWNEZ0V2N3Tjl0NjN5RVR3ME1qNDUxa1BJRkRieDdtMnRwMHJXSHprZHdrUC1VYnpBZlZEREhkS21LRU9rQTI3UjFOeUg3ZDNJNDVOeHZUSFlDYi1B?oc=5",
         "source": "LinkedIn",
-        "date": "Mon, 21 Dec 2026 06:45:17 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Data Engineer at Hi5 Recruitment — Canada | LinkedIn Jobs - LinkedIn",
-        "text": "Data Engineer at Hi5 Recruitment — Canada | LinkedIn Jobs&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0pKUDhJTHVGNHVmTUNmTlJzNUxmQXU0RTBQZ3RnbDJVTGtHazVPb3pnZ2lTc1dzR3hqS012YkJ5LThac0hndEI5aWUyNDdTR3hCUkdJM25KTlhHcjZLQWc5emdTaG9oYmlWc2ZVRHdYaHdPclRtVkNzT3RPb29KenFyNA?oc=5",
-        "source": "LinkedIn",
-        "date": "Sat, 19 Dec 2026 22:40:18 GMT",
-        "iso_date": "2026-12-19",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Senior Data Engineering Developer – ADF & Microsoft Fabric - LinkedIn",
-        "text": "Senior Data Engineering Developer – ADF & Microsoft Fabric&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOHRkUVpsTVdLTDBQUEZPOF9RdWRlUlRicFFKdnhMTDVyR2tpbkVNd1MwRGlrUUVEM3pFYUpHN1MxMkhzelBoekRFTmNTOTRFdVh1dzFIV0UyZ2x3TGhFU1ZlUWxzQldrd1NaaUFXOFhQeU9tbU9Oa0ZxLU55NE9ZTlRNVnZYM1FLbXZKbWZhZUxSQTZmNmpFNktBZkdpTU4zTzNqUnR4aThhQUgxdHluRmhlOEIyQmxCOHZ6LV95QjdzdHo1Q3NmVlEwYw?oc=5",
-        "source": "LinkedIn",
-        "date": "Fri, 18 Dec 2026 15:37:28 GMT",
+        "date": "Fri, 18 Dec 2026 08:12:13 GMT",
         "iso_date": "2026-12-18",
+        "channel": "LinkedIn",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "Senior Data Analyst – Data Modernization & Healthcare Analytics - LinkedIn",
+        "text": "Senior Data Analyst – Data Modernization & Healthcare Analytics&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWx5VXhyZFdoaGE4WWozN09VVUZ2ekg2VzZoMHJTbk9paG1paXdXdVgxY0xnNHcyNXp4RDJkNHFxdm5lY2hKdV84TkZ2dko2U0lrcThKUGRpQkxlazJqLXoxWm56eEFwei1lQjdPTTUtcTZLOG85eTBYUWItb3dLaUdxX2wxSXg0WmxFbFNXS1NjQ1JyVUREbmVpYWE1Yml5MEJaS3h4RnhmWkpFaEtJV3JfLW9BWEJwQmdySXZxUnUzbl9UU2dJTlRtQQ?oc=5",
+        "source": "LinkedIn",
+        "date": "Mon, 21 Dec 2026 16:38:15 GMT",
+        "iso_date": "2026-12-21",
         "channel": "LinkedIn",
         "analysis": {
           "summary": [
@@ -1442,6 +1226,24 @@
         }
       },
       {
+        "title": "MeatEater. . In 2019, the last known caribou in the Lower 48 was a lone cow with no offspring. In an effort to give her a fighting chance, biologists relocated her to British Columbia, where she could join the Columbia North herd.\n\nIt’s a sobering chapter in the history of North American wildlife.\n\nHear more about caribou and the challenges of managing them with Dr. Rob Serrouya on the latest episode of The MeatEater Podcast. - Facebook",
+        "text": "MeatEater. . In 2019, the last known caribou in the Lower 48 was a lone cow with no offspring. In an effort to give her a fighting chance, biologists relocated her to British Columbia, where she could join the Columbia North herd.\n\nIt’s a sobering chapter in the history of North American wildlife.\n\nHear more about caribou and the challenges of managing them with Dr. Rob Serrouya on the latest episode of The MeatEater Podcast.&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODNkd09sY0plN0F1MFF0T2xOZ2Izb2x2Mnh4ZkJnMWRNdXNyem42a2pha1E1V0l5T3Q0N3JQY2pEVGpXVWZDMjZMRXliR2t1VTRlOXhwTWFqYmlSLV93Q21HajFIeWtKblUzYU1DSWI1eFV2WDBPa0ZvODY3dXFYWFBzRHc1WUZmenZma3pobDN4QWtGZ3d4NkZn?oc=5",
+        "source": "Facebook",
+        "date": "Tue, 22 Dec 2026 20:00:16 GMT",
+        "iso_date": "2026-12-22",
+        "channel": "Facebook",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
         "title": "On International Migrants Day, Gambian migrant returnees reflect on their experiences of taking the \"backway,\" the local term for irregular migration routes to Europe. While some are rebuilding their lives through entrepreneurship, employment and community reintegration, others are still considering another journey despite the dangers. What opportunities have returnees found at home, and are they enough to outweigh the dream of reaching Europe? Their experiences offer insight into the challenges driving irregular migration and what makes staying in The Gambia worthwhile.  #DWAfrica - Facebook",
         "text": "On International Migrants Day, Gambian migrant returnees reflect on their experiences of taking the \"backway,\" the local term for irregular migration routes to Europe. While some are rebuilding their lives through entrepreneurship, employment and community reintegration, others are still considering another journey despite the dangers. What opportunities have returnees found at home, and are they enough to outweigh the dream of reaching Europe? Their experiences offer insight into the challenges driving irregular migration and what makes staying in The Gambia worthwhile.  #DWAfrica&nbsp;&nbsp;Facebook",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTA0THdnS3hyUFVodEREdURKblRYaWxwN2xLNnJLNkk3SkxrWUlJb2t4TGptQl9hSFZtNjl0RURvX0ducjZGMGM3UDdRa1g5UEtRek5YUjRYYkdCTkotNXR2NTFoaWdyMWRINHpxRVZrcVpsU2hYLU9oVkxOYUxPUHBfRTQtdENMNWpFYTl6WjZXbHd1MUhuV1dzTk5sLXNJU3JmSzNTQ2V6VDZmTHlVYnVvalA1Z2VieXU2aW01dENuRWQwVTJsSTZ4WW5nd1hKeXB6Nzl3?oc=5",
@@ -1460,29 +1262,11 @@
         }
       },
       {
-        "title": "Pennsylvania American Water plans to begin lowering water levels at Griffin Reservoir in late December ahead of a dam rehabilitation project scheduled to start in 2027. - Facebook",
-        "text": "Pennsylvania American Water plans to begin lowering water levels at Griffin Reservoir in late December ahead of a dam rehabilitation project scheduled to start in 2027.&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVFp4cko2eXNkMmZucXRMVEJ2TmY5TEQ1ZWNFUU1KQUx4MThDRE9pcks4cEE0ZTFPc0Q4c2VYc0Q4OW1taHluSy1zaFFOLTNpcXdyRWZlenV0UVZOX2xpcFQxbVdYTUJXNzNreFM2N0o4M01BUGRtSTJvVTFGUDhOd2xVZVdLT2JXZjlYZ1h1Tms5bVc5NlhoR2tCcUsybHRnbXlxSXdMV2xGOEpJZm1zWU85YUljYVEybnBwN2xkRUlBTzZlX2RTYnVTQ0FIOHRORXAweWFVaWU?oc=5",
-        "source": "Facebook",
-        "date": "Mon, 21 Dec 2026 16:20:34 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "Facebook",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "NVIDIA App & Driver Telemetry Reducer Utility - Reddit",
-        "text": "NVIDIA App & Driver Telemetry Reducer Utility&nbsp;&nbsp;Reddit",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUtOWElaSTBmWUtmaEJOVVA1dm1Bc2lGS0lweUJuWTVKaTM0UTZSNHU4aDVrckJTNk1vNnRicUFkZEthbGxSZ1ZLVC1xN0FQOWFzcFc0c0ttZXVwQkVYczRlbnlTbXFwbXBpbzgyLUxyRV9vM0RaZUM0TE5PM1FKM3A2TDBvUUhQSVkybGRzYnFndmhaeFQwZA?oc=5",
+        "title": "[OC] How many hours of minimum-wage work does one month's rent cost? - Reddit",
+        "text": "[OC] How many hours of minimum-wage work does one month's rent cost?&nbsp;&nbsp;Reddit",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc2d1OUFyLVhiclZQdUk3V2F1bnBNQWl6WkVQQV9WaU52MUQ3VXJodlBySUNEVnh2cU13QWxvQnV0QlFpUWhlbFlMbzlyS0RqNVE5RG9SbFZoYjN1SEh6dEZOcWNtMWpHdVhMaGVBVEg5ci1aTWN2TnRqZFlPTFBPWU93bDh2VW5IY2ZobUtwUHVBZ2ZpQTZ6SGJHOHRDTV9SdzhZNU1QX1o?oc=5",
         "source": "Reddit",
-        "date": "Thu, 17 Dec 2026 12:06:23 GMT",
+        "date": "Thu, 17 Dec 2026 16:53:34 GMT",
         "iso_date": "2026-12-17",
         "channel": "Reddit",
         "analysis": {
@@ -1496,12 +1280,30 @@
         }
       },
       {
-        "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace - Reddit",
-        "text": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace&nbsp;&nbsp;Reddit",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdl9EcTByN1dwQUUzdGYwM2FfNU83MDVYQzN6SWNsUGI0ZFZHUjNRM093ei1jVDNzemd3RkRtdGdfbUZKb1pZaE93ck9sMXBFdGNwZUNTREpNZ3pHRVV4SHQtMWEwUmp6RFdDaXVxQjV6d1lSVFlrUko5b0w2RzRZc3NST1MzMGlQYzZuT2c2aDl4WmE4Z0dRbU44bTBVYlhtUWNJcw?oc=5",
+        "title": "whats one thing that you hate about linux - Reddit",
+        "text": "whats one thing that you hate about linux&nbsp;&nbsp;Reddit",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdm1xYlVKbzVYbmtUa0h6dkdyMXBCZV9YZzRvLXZzYWJhd1lXNFN6UnFxSTNobTJwMUI0ajZhNEllWVI2T0lMM2hzNzZ0dXBwTXdEN0htLUp3aVB3MXlHdjJScE4xXzg4LTNQOFZWOUdJMmkzNHJTODlJWDZ4clQ5YkdOd2ZWeVhiZHFTTmotRDlSSDBabkRiSndrZnM0VlEt?oc=5",
         "source": "Reddit",
-        "date": "Sat, 19 Dec 2026 16:05:01 GMT",
-        "iso_date": "2026-12-19",
+        "date": "Sun, 20 Dec 2026 22:10:42 GMT",
+        "iso_date": "2026-12-20",
+        "channel": "Reddit",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "Finding a place is bs! - Reddit",
+        "text": "Finding a place is bs!&nbsp;&nbsp;Reddit",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tT1F6SFZJUlk4UkNndGZFMmdFS1N1bjRvRUpmMXVpZ3d3R05kMGx1eDZaX1VOZlR2aXhPNWtZUllhMFY1VmUwMi03YXZVNnJfemtnUHFrZDh6VEExYUVJVzR0MEVXaUttcENqUzRycnVtU2daeTl0alROUG9uaDQ?oc=5",
+        "source": "Reddit",
+        "date": "Sun, 20 Dec 2026 03:05:23 GMT",
+        "iso_date": "2026-12-20",
         "channel": "Reddit",
         "analysis": {
           "summary": [
@@ -1532,6 +1334,42 @@
         }
       },
       {
+        "title": "Fix TooManyRequestsForCapacity with Session Tags - Medium",
+        "text": "Fix TooManyRequestsForCapacity with Session Tags&nbsp;&nbsp;Medium",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmFySHBBcHdiVEVZaDRfUUdhWnJrNm9PbjR6VXlHUkRGUGhzZlFIV0dmSXRVbEVHUVZtd3FpekZ1RHpoQUd0YjZpVU1zbE4zTHRFVWlyZ1dZelpYR2xmd3k0NlFlbG8zZVV4eGZGb2I2bVYzaVppYjZFQ3JJREhMQ0JEcHdqbXI5d3Z2ZS0zVTlfTTdN?oc=5",
+        "source": "Medium",
+        "date": "Mon, 21 Dec 2026 09:27:09 GMT",
+        "iso_date": "2026-12-21",
+        "channel": "Medium",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "Unity Catalog ABAC on Views: Governed Tags, CREATE POLICY, and Enforcement on DBR 19 - Medium",
+        "text": "Unity Catalog ABAC on Views: Governed Tags, CREATE POLICY, and Enforcement on DBR 19&nbsp;&nbsp;Medium",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYlkzUWI2aEZCdVZiNkxUZTRFQ1ZjOTVSLVYzODNTeHBieXQ2OTNZZENuS2ZvVlk5cGsxUWc3SFRqUjhOY3Z1cmtpQUVBTXpZNUhQZm9GUjNWUFR6cENra1dJRmpCZ0JLQjVOTmltNHc3Z09hY1BOcmRFTmlkeFJ2eHJvT2RwQURVNndqQXpFTFRocU9BRXdzakNUVFVsQi1lSmZMc1VBOXlUc2hIQVd5OUFXc3h2Y3JxSGw4UXRKQVdLZmx1WHNB?oc=5",
+        "source": "Medium",
+        "date": "Mon, 21 Dec 2026 05:54:31 GMT",
+        "iso_date": "2026-12-21",
+        "channel": "Medium",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
         "title": "NY Governor subway safety announcement after Chef Jack Liang deadly beating - YouTube",
         "text": "NY Governor subway safety announcement after Chef Jack Liang deadly beating&nbsp;&nbsp;YouTube",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02RlRFQ3ZWTjR5WE9pUU1PMEE3bl9VUHFCenBUMERrX1FXcDNrLUdjSGJ3OHJacG9DMVJNenlJWUZtdWlLblFBYUl0c2NYVm9IejFQOVZ3?oc=5",
@@ -1550,12 +1388,12 @@
         }
       },
       {
-        "title": "Adobe Experience Platform Data Ingestion Scenario Interview Questions 2026 | 30 Q&A, Experienced - YouTube",
-        "text": "Adobe Experience Platform Data Ingestion Scenario Interview Questions 2026 | 30 Q&A, Experienced&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tTmxEbWdEeGNLQU1YWlk4bkViNkVrRTlNZ0U4YTJvcHFwWjhQNlZQclZIUUFZUm1UeEh2STdHb0V1X2hUSFg1azFrNVVYV0V0bl9FVnRn?oc=5",
+        "title": "Where the US is Growing and Where They Are Showing. - YouTube",
+        "text": "Where the US is Growing and Where They Are Showing.&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LTjhlcFFBSnNTNXJMdDJudWNjdzBQYTUxYTNseVVIdWk4MWNWR0lfaXd5NE9Ic1ZPdkEzemFwSnU0Ym43NV9aNGgxS2FxeUNjNUthMzZB?oc=5",
         "source": "YouTube",
-        "date": "Tue, 15 Dec 2026 02:24:29 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Tue, 22 Dec 2026 01:11:52 GMT",
+        "iso_date": "2026-12-22",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -1606,11 +1444,11 @@
         }
       },
       {
-        "title": "OpenAI halts rogue AI agents after they plan virtual wedding - LinkedIn",
-        "text": "OpenAI halts rogue AI agents after they plan virtual wedding&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHFlYjNNWm9lbFh2NWhxT3gzcE5mWTRyZ29VX0JMWEU2UnFVYW9GUUNnRjFDT0xFLTV2VFV1WGZyNzBkbFJTNGliUkNDQXhsbFE1eFdZckEwa1FhVGt5bjU3dE1tSGNHNzNSellfYU1RLVc2UzVnSklRSkFtLUYxV04tUE1GUXdKaC1ReVFWSERoanpPb0FtdVFYTWdkc0p0cEdSbUJDY1M?oc=5",
-        "source": "LinkedIn",
-        "date": "Mon, 21 Dec 2026 15:37:11 GMT",
+        "title": "Data Governance Manager at Irish Life — Dublin, County Dublin, Ireland | LinkedIn Jobs - LinkedIn Ireland",
+        "text": "Data Governance Manager at Irish Life — Dublin, County Dublin, Ireland | LinkedIn Jobs&nbsp;&nbsp;LinkedIn Ireland",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmZSR0ZWcFptZ2hOZXNjc3U0RkdMWkFuT1REMndNWWg3NU9ZYnBLb0VvVlFBQ0I5RndUY1FPRi04YTBPTmNTaXd0TW01dVRqd19nTGVZSmRYRW80cFphLVAyTnhzRXdvZzk2ODhQUThSUlBUc0FfUGhIdTJJN2hHa0x0VVRMNzRrc2c?oc=5",
+        "source": "LinkedIn Ireland",
+        "date": "Mon, 21 Dec 2026 16:46:09 GMT",
         "iso_date": "2026-12-21",
         "channel": "LinkedIn",
         "analysis": {
@@ -1624,31 +1462,13 @@
         }
       },
       {
-        "title": "Director of Enterprise Applications and Data Governance - LinkedIn",
-        "text": "Director of Enterprise Applications and Data Governance&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaU12Z3puX2JjTkR6TFpwRWZyWXFHNUdCZ01xYzI0THRmRW9KMElfNUZTNnJIYlZQSTJIQ2VDZW9xajM0MjB0Y3l2N1B5TjJmSXRtS1V5SE9oR2w4RTBKN2c4NWZoc1l3LUtSN0RoYU9hSHNxZWota2ZzaWZvcmpEemt3VTNuZFhnVU80WHNUemFwTmxnR0dqRDFsU2c3Zml2WktUWVFVTjcxVXJKRDVHWndaYjRhVmRENUpxTQ?oc=5",
+        "title": "Enterprise Data Governance Lead(UTILITY CLIENT EXPERIENCE IS MANDATORY - LinkedIn",
+        "text": "Enterprise Data Governance Lead(UTILITY CLIENT EXPERIENCE IS MANDATORY&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNXlOREJTN0otemVFakhOZnJ2TW1VSnJ5cnVsLUFycVFzd3BKTnA4YXZGYXd3Y1QtVzVCMHYyd19ic0VSZm5KOTJ4bGIxUG1kUzhOSklXM2JTbXBVYkVrVU9sRUFkOEJnZWt3X2hDNUhUY2QxbWExMXFGZzN3RzQ0SEhZZHd2UzhMd1VqdFoxZ0EwZW9ia1pTRWxlRDBia2x0Z21Jc3lNbGpSOVJRSE10M1lXYmhjVFNLYmhxTVJwMDVYTVpGdVJteWYyNVhPSnlI?oc=5",
         "source": "LinkedIn",
-        "date": "Fri, 18 Dec 2026 20:35:13 GMT",
-        "iso_date": "2026-12-18",
-        "channel": "LinkedIn",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Steve Kornacki gives us a deep dive on the NFC North title probability. 👀\n\n📺 Sunday Night Football on NBC & Peacock - Facebook",
-        "text": "Steve Kornacki gives us a deep dive on the NFC North title probability. 👀\n\n📺 Sunday Night Football on NBC & Peacock&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZVFwRFgtRkNGUGNIeEl1XzhHQ2g4Ty1fenlkb1FROUNGazVDX1hGRFoza1JTTGNoQ0Q4VUhENExqSzRReTRFdnlOYy01XzZUQXh2enBKUWMteWVFaXlaeWhDZDlFTHlOd2ZrZEduU0dhcDAtWkRtOFZuM3A1eUFOOE9xUDlPS0w0R0lhbGhuaUk4TXl0UUxYS2JweUFFTklsNzhxVWozVVZoTW54MlREY2R6V0pIQWpmd1V3cVJ3VmlJNWlCam9oSEUxc1ozLWUzY2g3Zlhn?oc=5",
-        "source": "Facebook",
-        "date": "Mon, 21 Dec 2026 00:43:08 GMT",
+        "date": "Mon, 21 Dec 2026 22:27:32 GMT",
         "iso_date": "2026-12-21",
-        "channel": "Facebook",
+        "channel": "LinkedIn",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -1696,13 +1516,13 @@
         }
       },
       {
-        "title": "Programming Is Dead, Again?! Like This Time For Real Or Not Again?! | by Jan Kammerath | Dec, 2026 - Medium",
-        "text": "Programming Is Dead, Again?! Like This Time For Real Or Not Again?! | by Jan Kammerath | Dec, 2026&nbsp;&nbsp;Medium",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnJfS0RnTlAzOEFOd1NoZUhNc21OWkhmQlQ1M0NvTnRXbi1kbXlRaWVlNEIyaTJFSUFUbWxRQ0tGWmhJQzdDMGF4eW1xVWQ2anhWc2ViUXpDZTNhd1ZqOEM0OXpmUkgzeS1kbHpubW9QaVdOUFhTUzl5X1U4WXhjcXpYRWNwYjRaRFd5TXRCMTJ6WjBjV0IwMDJ6cGhzZWY3ZE9yZUFmeG5ORkNl?oc=5",
-        "source": "Medium",
-        "date": "Mon, 21 Dec 2026 09:54:53 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "Medium",
+        "title": "What Happened to the Private Credit ‘SaaSpocalypse’? | WSJ’s Take On the Week - YouTube",
+        "text": "What Happened to the Private Credit ‘SaaSpocalypse’? | WSJ’s Take On the Week&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hUHU2NGdQNFhJMDF6SnY1SUQ0SVpETmR6STlOZWUxV2RYdlhzMWMxcEJSSE1UY0NZQ08wRmZackxuT3FBYnNhTWFBeWhVdHlrT3lLSEx3?oc=5",
+        "source": "YouTube",
+        "date": "Sun, 20 Dec 2026 12:00:22 GMT",
+        "iso_date": "2026-12-20",
+        "channel": "YouTube",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -1714,11 +1534,11 @@
         }
       },
       {
-        "title": "What Happened to the Private Credit ‘SaaSpocalypse’? | WSJ’s Take On the Week - YouTube",
-        "text": "What Happened to the Private Credit ‘SaaSpocalypse’? | WSJ’s Take On the Week&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hUHU2NGdQNFhJMDF6SnY1SUQ0SVpETmR6STlOZWUxV2RYdlhzMWMxcEJSSE1UY0NZQ08wRmZackxuT3FBYnNhTWFBeWhVdHlrT3lLSEx3?oc=5",
+        "title": "20TB to 26TB Hard Disk Failure Rate Analysis - YouTube",
+        "text": "20TB to 26TB Hard Disk Failure Rate Analysis&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obTNod1RTR1NxT2w5X3JxdXlObXFMUjdBVTFoSDlHcHVKWUJhM3k5bk51T2RqQkNub285ZHA2dzJEd2lvYzVkOXZUdmV6djFWcUgzeU1n?oc=5",
         "source": "YouTube",
-        "date": "Sun, 20 Dec 2026 12:00:22 GMT",
+        "date": "Sun, 20 Dec 2026 18:55:23 GMT",
         "iso_date": "2026-12-20",
         "channel": "YouTube",
         "analysis": {
@@ -1748,45 +1568,9 @@
           "zetaris_relevance": "",
           "lead_score": "Cold"
         }
-      },
-      {
-        "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain - YouTube",
-        "text": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84RzlGelpHUVh4VW12ZmlQWG1vdG5ZS0RzM2hPQ0lJR2tTM3BBN3lPVVBtOWNCUmY0aE1vM1hMWFRUYk1sSW11Zmk0eTRQcWx4dUdpZXp3?oc=5",
-        "source": "YouTube",
-        "date": "Thu, 17 Dec 2026 14:00:20 GMT",
-        "iso_date": "2026-12-17",
-        "channel": "YouTube",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
       }
     ],
     "data warehouse consolidation": [
-      {
-        "title": "Institutional Debt, SOFOM Consolidation Scale Mexican B2B Credit - Mexico Business News",
-        "text": "Institutional Debt, SOFOM Consolidation Scale Mexican B2B Credit&nbsp;&nbsp;Mexico Business News",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcG4xYTdkWXNiUGliTUhFVXlsNFJGY2FzaXc5a0ZScjhEUW5xT0dFMXJXaXQ5RXljNzNDcjlGVC1YSjdROTdmYnIzMWtSUXducTFMVnBOZV9CM2RoUFNpQ21HdVpJWTBTUlE4VC1COVBJWnZidjA3M0E1N3BRSTBiMUhOWk1lV1RWOUY2NUdxUGZ1SjYyLUJHdXVxTWY3UUp3YU0yYWdGSQ?oc=5",
-        "source": "Mexico Business News",
-        "date": "Mon, 21 Dec 2026 22:18:35 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "News",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
       {
         "title": "ODW Logistics - Integrated Retail Logistics - yespress.io",
         "text": "ODW Logistics - Integrated Retail Logistics&nbsp;&nbsp;yespress.io",
@@ -1842,12 +1626,12 @@
         }
       },
       {
-        "title": "Sagent LoanServ SaaS Data SME at Consolidated Analytics — United States | LinkedIn Jobs - LinkedIn",
-        "text": "Sagent LoanServ SaaS Data SME at Consolidated Analytics — United States | LinkedIn Jobs&nbsp;&nbsp;LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcXd6N0hmVFA0a1JZNFIwMkRFeGxqOW95VVM4alR5T1o1T0tXbEZQMHlsTTF0a2taWFQyMDdRU3ozQmZsSDVEbjlMV0s5Vl9NUWF3UFdZT1RVUll1QmdBQzUyVmwxR3JiaUhrU0RNdU91QXhRVlU2UXJhM3BmWm1OV0FJUTJodTdFX1YyQ1R1YmZ0OFdBZk8ta1NZRmkyQkFBVE93?oc=5",
+        "title": "Senior Business Intelligence & Data Reporting Analyst - LinkedIn",
+        "text": "Senior Business Intelligence & Data Reporting Analyst&nbsp;&nbsp;LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ01uN1JPbXFMVGFmem1SU0I4YjY1X08zbnkwR1RVMVJHaHBjZXdtZndmN0NVbno4eG5idzdsSlZYQlVBZ2dmTlNDS2JOWTRoOGJpWFYwamluMVZsQy0xdUxBRUk3a1gyaGJfcmt1QnItNFMxWmRKNFlubnEyNVZzbmZOeHE2TVpIWGRKRTc1WmdFTW5zRG5vVlFOdlhWTGVpOTlfTFp3OTNzcWFX?oc=5",
         "source": "LinkedIn",
-        "date": "Thu, 17 Dec 2026 22:17:06 GMT",
-        "iso_date": "2026-12-17",
+        "date": "Fri, 18 Dec 2026 14:01:36 GMT",
+        "iso_date": "2026-12-18",
         "channel": "LinkedIn",
         "analysis": {
           "summary": [
@@ -1878,13 +1662,31 @@
         }
       },
       {
-        "title": "Shajai Jacob, MD & CEO, Anacity, ANAROCK Business Services, discusses how integrated technology, data security and AI are transforming community management and enhancing resident experiences.\n\n#RealtyPlus #RealtyPlusAwards #SmartCommunityManagement #RealEstateTechnology - Facebook",
-        "text": "Shajai Jacob, MD & CEO, Anacity, ANAROCK Business Services, discusses how integrated technology, data security and AI are transforming community management and enhancing resident experiences.\n\n#RealtyPlus #RealtyPlusAwards #SmartCommunityManagement #RealEstateTechnology&nbsp;&nbsp;Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcTVvaWtyOU9kUlZJa29hemJTekZnMzRSLVRJcklrYUV1bjdSV3Vpb0ljVHZkUDNhQzh1anNKVXczcXg4X0w3Qy1HTWU3OC1jVWwzelJTSDJmdDJpZmlySWNKSHpVNDhDVWdfbko2aHl0X3BnV2k4eFFSUDdqTTdtQVlCTzdLdUpoN3ZCYldiWmliVVg2Zjc3NFphNkoxUy0td2pjWHNZVFRlX3MzZF9PLTVZbV9sLW9CTDFiamExbzUxaElVVHVoRzdRTFV5U3JxTXp6MDdLWWRIQQ?oc=5",
+        "title": "Which Platforms Support Order Consolidation Across Warehouses - Facebook",
+        "text": "Which Platforms Support Order Consolidation Across Warehouses&nbsp;&nbsp;Facebook",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHV6ZVRCSEVGdTQxUHVEOTQ4ZFhqVTdRSlVTd0p2ZmVNV1BIMFJiY3M5Ym9LcHp4QTRjWWRfRXc4NnY0TzE3MFN1YmJTRGZDU0p0MXdnWjlFOW10Ull6cV81cGo3UjIzQ1Z3TEpTbVo0TWF6eWRzS2RjSGJmMWJfak1jcW51MkhDaXZtamlpMkFyUW03ajMya0FLaUFxeDA?oc=5",
         "source": "Facebook",
-        "date": "Thu, 17 Dec 2026 14:38:50 GMT",
-        "iso_date": "2026-12-17",
+        "date": "Mon, 21 Dec 2026 14:21:05 GMT",
+        "iso_date": "2026-12-21",
         "channel": "Facebook",
+        "analysis": {
+          "summary": [
+            "Analysis unavailable due to API error."
+          ],
+          "company": "Not specified",
+          "pain_point": "Unknown",
+          "zetaris_relevance": "",
+          "lead_score": "Cold"
+        }
+      },
+      {
+        "title": "I shouldn’t have to study tech or finance to have a decent life. - Reddit",
+        "text": "I shouldn’t have to study tech or finance to have a decent life.&nbsp;&nbsp;Reddit",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdER5WHNGcUZ5TUpWN01URFNLSjVWR21URkVCMEJxY2hZSXo1bXZCdjhDcVVJbnlqdUFoNzJSdDA2Y1ltWS1MR2NfamdmYXp5c0lQLVY5MzNPd2RrZTQwN1ZLZTBydlg3cHZqeHRRcERFRGFHeTgzNi1OellKbUNOYVozSVNTaUVxdzNaZXBRY2hmWkNvUmxsMm5RdlQ1V0lESVhzVTNLMUVXUQ?oc=5",
+        "source": "Reddit",
+        "date": "Tue, 22 Dec 2026 03:12:28 GMT",
+        "iso_date": "2026-12-22",
+        "channel": "Reddit",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -1914,49 +1716,13 @@
         }
       },
       {
-        "title": "my laptop locked in the middle of a 1:1 with my manager. that's how we both found out - Reddit",
-        "text": "my laptop locked in the middle of a 1:1 with my manager. that's how we both found out&nbsp;&nbsp;Reddit",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW1WazM0aWZmOE0tTWNNUDJ6djZKMWFfc1dIZ1c5WW9uTy0yWGFOYlpDZ3FPWlI1cHJqYUxyMmVTZVlxQWNDck1LR19fY1cyQndtc09NZlpWVUlxQW9sV25mOC1IRTFlZ0ZLMEE1cHo0RTIwNVQ3YXFTaUVtcVpvWlB0My1XUzg1YlduMUwxQ0VpM1RlQTVtZUJkSHhyZXRSV0FGME82T0d3RTQ?oc=5",
+        "title": "What is a new rule your workplace introduced that backfired almost immediately? - Reddit",
+        "text": "What is a new rule your workplace introduced that backfired almost immediately?&nbsp;&nbsp;Reddit",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDlzSDRaTHhva0h3YXhxdHNJbXVTQ1ZGaTNjLTZCLXdoNDZUWHVDcXctVkRyZUNtWk1JTlVWUFlQN0s3cFNKM204MnV3bV85T1QydW5lWkg1NFRGRkcxQlhPNGo3OUgtZG1XSDJ3dDhGbURvSllncVRGLWstYmNjcWJjd1Azc25ETGp3N0Ewc1ZOeHFjUlMzRjAyN1BWZUlNaktsZg?oc=5",
         "source": "Reddit",
-        "date": "Sun, 20 Dec 2026 12:19:53 GMT",
-        "iso_date": "2026-12-20",
+        "date": "Thu, 17 Dec 2026 16:28:07 GMT",
+        "iso_date": "2026-12-17",
         "channel": "Reddit",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "MySQL CDC Explained: Real-Time Change Data Capture Guide | by Rajeev Gupta | Data Management | Dec, 2026 - Medium",
-        "text": "MySQL CDC Explained: Real-Time Change Data Capture Guide | by Rajeev Gupta | Data Management | Dec, 2026&nbsp;&nbsp;Medium",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2VLeElvRGVpSHUzRFEya0xSMUpHNlNtNGhzVTZ1RXBabkRnMlMwWWp6eGtsSGN5V2R4OFQ5V0ZNRFNtTU13anUzall5TzFHMjFtR0l2N1hYRGZVbHhXRFhKWDRiZmV0R1JpdU5aM2NpVjdFVXNrd0RfZ0stWE9NSmVoYTVENDBUaFNOamxUTWtQNjVqUkhJbGVza0xYcHd2QnFCVU5B?oc=5",
-        "source": "Medium",
-        "date": "Mon, 21 Dec 2026 04:31:03 GMT",
-        "iso_date": "2026-12-21",
-        "channel": "Medium",
-        "analysis": {
-          "summary": [
-            "Analysis unavailable due to API error."
-          ],
-          "company": "Not specified",
-          "pain_point": "Unknown",
-          "zetaris_relevance": "",
-          "lead_score": "Cold"
-        }
-      },
-      {
-        "title": "Power BI Direct Lake on Databricks: Architecture Patterns &Trade-offs - Medium",
-        "text": "Power BI Direct Lake on Databricks: Architecture Patterns &Trade-offs&nbsp;&nbsp;Medium",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHRJNDl3NGRBc0NsVFhjV1EtdHZKSVNKdFo3S2ZMSEFDWDJOZzRoeXBMOUZmMXNzZGNzOWU0SnpNTHF1VENVNXU0TjBzQUw2Vl9lbTNNWm5FRFR2Y09fbE1OTk9TYk1qeHpHUFhud3ljTXhFY1VzQjdiSUZrLTh6Y2xQeXpoeEZWWTRBT01ZRVZCb1dGb25kNjY5c1FGSUF5a1BFdFJOSjY?oc=5",
-        "source": "Medium",
-        "date": "Sun, 20 Dec 2026 17:11:55 GMT",
-        "iso_date": "2026-12-20",
-        "channel": "Medium",
         "analysis": {
           "summary": [
             "Analysis unavailable due to API error."
@@ -2004,12 +1770,12 @@
         }
       },
       {
-        "title": "Build a More Secure Microsoft Fabric Environment with Stronger Data Permissions - YouTube",
-        "text": "Build a More Secure Microsoft Fabric Environment with Stronger Data Permissions&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Gb3M1c2NhWTRrMlliQzlFa3B4RnVzTDM0UFAtTmo3c0xuQ0V0ZFExQUtiR3p3QzZjOTFNaDJjWnpBZ2RZeEVUVC1MOWJ4RlBjY0g0ZHZn?oc=5",
+        "title": "Use Dataflow Gen2 to Ingest, Transform and Prepare Data for Analytics - YouTube",
+        "text": "Use Dataflow Gen2 to Ingest, Transform and Prepare Data for Analytics&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IbUIxNFdVMFNxVHFSd243SklYSXNtVkcwdmVZSHlScTB2aEhzM25peUUweHAzMzNETFY5VXNYUTczNFRNNmF0VGYybGpDaGxndGF1ZlFB?oc=5",
         "source": "YouTube",
-        "date": "Tue, 15 Dec 2026 04:52:47 GMT",
-        "iso_date": "2026-12-15",
+        "date": "Thu, 17 Dec 2026 06:47:21 GMT",
+        "iso_date": "2026-12-17",
         "channel": "YouTube",
         "analysis": {
           "summary": [
@@ -2022,12 +1788,12 @@
         }
       },
       {
-        "title": "Use Dataflow Gen2 to Ingest, Transform and Prepare Data for Analytics - YouTube",
-        "text": "Use Dataflow Gen2 to Ingest, Transform and Prepare Data for Analytics&nbsp;&nbsp;YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IbUIxNFdVMFNxVHFSd243SklYSXNtVkcwdmVZSHlScTB2aEhzM25peUUweHAzMzNETFY5VXNYUTczNFRNNmF0VGYybGpDaGxndGF1ZlFB?oc=5",
+        "title": "1. Introduction to SAP BW/4HANA Course, Understanding the Use Case for SAP BW , Episode 1, Learning - YouTube",
+        "text": "1. Introduction to SAP BW/4HANA Course, Understanding the Use Case for SAP BW , Episode 1, Learning&nbsp;&nbsp;YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qUkstb3lTckdFOERtWWRYUWdLNkZuUHdwZFMtU25JNmMwclFEQ1VzNlRyc0FzbzkyVGxhRlNRb3luSmQySGNwUUNwU181M2Qxb3F0U3J3?oc=5",
         "source": "YouTube",
-        "date": "Thu, 17 Dec 2026 06:47:21 GMT",
-        "iso_date": "2026-12-17",
+        "date": "Fri, 18 Dec 2026 12:14:35 GMT",
+        "iso_date": "2026-12-18",
         "channel": "YouTube",
         "analysis": {
           "summary": [
